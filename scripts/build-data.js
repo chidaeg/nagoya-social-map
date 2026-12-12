@@ -44,6 +44,12 @@ const WEL_CACHE = path.join(CACHE, "wel");
 const wamCache = () => path.join(CACHE, WAM_VERSION);
 const GEOCODE_CACHE = path.join(CACHE, "geocode.json");
 const OUT = path.join(__dirname, "..", "data", "facilities.json");
+const AICHI_EVENTS = path.join(__dirname, "..", "data", "aichi-events.tsv");
+const CHANGES = path.join(__dirname, "..", "data", "changes.json");
+const CHANGES_KEEP = 60; // changes.json に残す更新回数（月2回で約2年半）
+// 1回の更新で消える件数がこれを超えたら、取得失敗などの異常とみなして止める。
+// WAM の版切り替え（年2回）でも実績は数十件。意図的なら ALLOW_MASS_REMOVAL=1 で実行する。
+const MAX_REMOVED = 300;
 
 // ウェルネットの種別番号(kind) -> 当サイトの表示カテゴリ。
 // 基準該当/共生型は基本カテゴリへ集約。市独自事業(移動支援/地域活動支援)も含む。
@@ -432,6 +438,118 @@ function collectAdjacentFacilities(excludeBizNos) {
   return out;
 }
 
+// ---------- 愛知県の指定・廃止情報（隣接市町） ----------
+// WAM は年2回の更新なので、その間の新規指定・廃止を県の公表（data/aichi-events.tsv）で補う。
+// 県サイトはスクリプトから取得できないため、TSV は人（Claude in Chrome）が月1回追記する。
+// 大府市・名古屋市・中核市は市が指定するため県の一覧には載らない。
+
+// 県のサービス名（全角・半角混在、「(一般型)」「(共生型)」等の付記あり）→ 表示カテゴリ
+const CATEGORY_SET = new Set(Object.values(WAM_SVC_CATEGORY));
+function prefCategory(svc) {
+  let s = (svc || "")
+    .replace(/[\uFF01-\uFF5E]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
+    .replace(/\s+/g, "");
+  s = s.replace(/\((共生型|基準該当|一般型|資格取得型|介護サービス包括型|外部サービス利用型|日中サービス支援型)\)/g, "");
+  s = s.replace(/\(([AB])型\)/, "$1型");
+  if (s === "共同生活援助") return "共同生活援助（グループホーム）";
+  s = s.replace(/\(/g, "（").replace(/\)/g, "）");
+  return CATEGORY_SET.has(s) ? s : null;
+}
+
+function loadAichiEvents() {
+  if (!fs.existsSync(AICHI_EVENTS)) return [];
+  const events = [];
+  for (const line of fs.readFileSync(AICHI_EVENTS, "utf8").split("\n")) {
+    if (!line.trim() || line.startsWith("#")) continue;
+    const [kind, date, no, svc, name, address] = line.split("\t");
+    const category = prefCategory(svc);
+    if (!category) { console.log(`   WARN 県データのサービス名を判別できず: ${svc}（${name}）`); continue; }
+    events.push({ kind, date, no, category, name: (name || "").trim(), address: (address || "").trim() });
+  }
+  return events;
+}
+
+// 隣接市町の配列に県の指定・廃止を反映する。事業所番号×カテゴリごとに最新の出来事で判断。
+// 戻り値: 県の廃止届で除いた事業所の id → 廃止日（changes.json の理由表示用）
+async function applyAichiEvents(adjacent, nagoyaBizNos) {
+  const latest = new Map();
+  for (const e of loadAichiEvents()) {
+    const k = e.no + "_" + e.category;
+    const cur = latest.get(k);
+    if (!cur || e.date >= cur.date) latest.set(k, e);
+  }
+  const closedIds = new Map();
+  let removed = 0, added = 0, failed = 0;
+  for (const e of latest.values()) {
+    const id = "wam_" + e.no + "_" + e.category;
+    const idx = adjacent.findIndex((x) => x.id === id);
+    if (e.kind === "h") {
+      if (idx >= 0) { adjacent.splice(idx, 1); removed++; }
+      closedIds.set(id, e.date);
+      continue;
+    }
+    if (idx >= 0 || nagoyaBizNos.has(e.no)) continue; // WAM に既にある
+    const city = matchAdjacentCity(e.address);
+    if (!city) continue;
+    const head = e.address.split(/[\s　]/)[0];
+    const g = await geocode("愛知県" + head);
+    if (!g) { failed++; console.log(`   WARN 県の新規指定の座標が取れず: ${e.name} ${e.address}`); continue; }
+    adjacent.push({
+      id,
+      name: e.name,
+      category: e.category,
+      ward: city.ward,
+      address: city.ward + cleanWamBanchi(e.address, city),
+      corp: "",
+      lat: Math.round(g.lat * 1e6) / 1e6,
+      lng: Math.round(g.lng * 1e6) / 1e6,
+      approx: !g.precise,
+      tel: "",
+      url: "",
+      target: [],
+      features: [],
+      note: `愛知県 ${e.date} 指定（WAM未掲載）`,
+    });
+    added++;
+  }
+  console.log(`   県の指定・廃止を反映: 廃止で除外 ${removed} / 新規指定を追加 ${added}` +
+    (failed ? ` / 座標取得失敗 ${failed}` : ""));
+  return closedIds;
+}
+
+// ---------- 変更履歴（消えた・増えた事業所） ----------
+function todayJST() {
+  return new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+}
+function recordChanges(prev, next, closedIds) {
+  const brief = (x) => ({
+    id: x.id,
+    wam: (String(x.id).match(/\d{10}/) || [null])[0],
+    name: x.name,
+    category: x.category,
+    ward: x.ward,
+    address: x.address,
+  });
+  const prevById = new Map(prev.map((x) => [x.id, x]));
+  const nextIds = new Set(next.map((x) => x.id));
+  const removed = prev.filter((x) => !nextIds.has(x.id)).map((x) => ({
+    ...brief(x),
+    reason: closedIds.has(x.id) ? `愛知県に廃止の届出（${closedIds.get(x.id)}）` : "元データから消えた（廃止・休止・番号変更などの可能性）",
+  }));
+  const added = next.filter((x) => !prevById.has(x.id)).map(brief);
+  if (removed.length > MAX_REMOVED && process.env.ALLOW_MASS_REMOVAL !== "1") {
+    throw new Error(
+      `前回から ${removed.length} 件が消えています（上限 ${MAX_REMOVED}）。取得失敗の可能性があるため書き出しを中止しました。` +
+      `意図した変更なら ALLOW_MASS_REMOVAL=1 で再実行してください。`
+    );
+  }
+  if (!removed.length && !added.length) return { removed: 0, added: 0 };
+  const log = fs.existsSync(CHANGES) ? JSON.parse(fs.readFileSync(CHANGES, "utf8")) : [];
+  log.unshift({ date: todayJST(), wamVersion: WAM_VERSION, removed, added });
+  fs.writeFileSync(CHANGES, JSON.stringify(log.slice(0, CHANGES_KEEP), null, 1) + "\n");
+  return { removed: removed.length, added: added.length };
+}
+
 // ---------- ウェルネット: 種別ごとにCSV取得 ----------
 async function fetchWelKind(kind) {
   fs.mkdirSync(WEL_CACHE, { recursive: true });
@@ -575,8 +693,9 @@ async function main() {
   for (const kind of kinds) {
     const category = KIND_CATEGORY[kind];
     let rows;
+    // 1種別でも取れないまま続けると、その種別がまるごと「消えた（廃止）」扱いになるため止める。
     try { rows = await fetchWelKind(kind); }
-    catch (e) { console.log(`   SKIP kind=${kind} (${e.message})`); continue; }
+    catch (e) { throw new Error(`ウェルネット kind=${kind}（${category}）の取得に失敗: ${e.message}`); }
     const H = rows[0];
     const c = (n) => H.indexOf(n);
     const cName = c("施設・サービス名");
@@ -649,6 +768,7 @@ async function main() {
 
   console.log("③ 隣接市町の事業所をWAMから取り込み中...");
   const adjacent = collectAdjacentFacilities(nagoyaBizNos);
+  const closedIds = await applyAichiEvents(adjacent, nagoyaBizNos);
   const adjStats = {};
   adjacent.forEach((x) => {
     out.push(x);
@@ -687,7 +807,10 @@ async function main() {
       a.category.localeCompare(b.category, "ja") ||
       a.name.localeCompare(b.name, "ja")
   );
+  const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : [];
+  const ch = recordChanges(prev, out, closedIds); // 異常に多く消える場合はここで止まる
   fs.writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n");
+  console.log(`変更: 消えた ${ch.removed} 件 / 増えた ${ch.added} 件（data/changes.json に記録）`);
 
   console.log("\n=== カテゴリ別件数 ===");
   Object.entries(stats).sort().forEach(([k, v]) => console.log(`  ${k}: ${v}`));

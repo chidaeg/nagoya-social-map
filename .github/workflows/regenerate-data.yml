@@ -32,10 +32,10 @@ jobs:
 
       - name: 変更があればコミット＆プッシュ
         run: |
-          if [ -n "$(git status --porcelain data/facilities.json)" ]; then
+          if [ -n "$(git status --porcelain data/facilities.json data/changes.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add data/facilities.json
+            git add data/facilities.json data/changes.json
             git commit -m "data: 定期再生成（Google Geocoding, $(date -u +%Y-%m-%d) UTC）"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"

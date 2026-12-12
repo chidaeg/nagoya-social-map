@@ -28,15 +28,20 @@ const path = require("path");
 const https = require("https");
 const { execSync } = require("child_process");
 
-const WAM_VERSION = "202603"; // 座標補完に使うWAM版
+// 座標補完に使うWAM版（YYYYMM）。WAMは年2回（3月・9月）更新されるため、
+// 実行時に公開ページから最新版を自動検出する。検出できなければ下の既定値を使う。
+// 環境変数 WAM_VERSION で明示指定も可能。
+const WAM_VERSION_FALLBACK = "202609";
+const WAM_INDEX = "https://www.wam.go.jp/content/wamnet/pcpub/top/sfkopendata/";
+let WAM_VERSION = WAM_VERSION_FALLBACK;
 const WEL_EXPORT =
   "https://www.kaigo-wel.city.nagoya.jp/view/wel/jigyosho/export_items";
-const WAM_BASE = `https://www.wam.go.jp/content/files/pcpub/top/sfkopendata/${WAM_VERSION}`;
+const wamBase = () => `https://www.wam.go.jp/content/files/pcpub/top/sfkopendata/${WAM_VERSION}`;
 const GSI_API = "https://msearch.gsi.go.jp/address-search/AddressSearch";
 
 const CACHE = path.join(__dirname, ".cache");
 const WEL_CACHE = path.join(CACHE, "wel");
-const WAM_CACHE = path.join(CACHE, WAM_VERSION);
+const wamCache = () => path.join(CACHE, WAM_VERSION);
 const GEOCODE_CACHE = path.join(CACHE, "geocode.json");
 const OUT = path.join(__dirname, "..", "data", "facilities.json");
 
@@ -264,9 +269,32 @@ function inArea(lat, lng) {
   );
 }
 
+// ---------- WAM: 最新版の検出 ----------
+async function resolveWamVersion() {
+  if (process.env.WAM_VERSION) {
+    WAM_VERSION = process.env.WAM_VERSION;
+    console.log(`   WAM版: ${WAM_VERSION}（環境変数で指定）`);
+    return;
+  }
+  try {
+    const html = await httpGet(WAM_INDEX);
+    const vers = [...html.matchAll(/sfkopendata\/(20\d{4})\//g)].map((m) => m[1]);
+    if (vers.length) {
+      WAM_VERSION = vers.sort().at(-1);
+      console.log(`   WAM版: ${WAM_VERSION}（公開ページから自動検出）`);
+      return;
+    }
+    console.log(`   WAM版の自動検出に失敗（版が見つからない）→ 既定値 ${WAM_VERSION}`);
+  } catch (e) {
+    console.log(`   WAM版の自動検出に失敗（${e.message}）→ 既定値 ${WAM_VERSION}`);
+  }
+}
+
 // ---------- WAM: 事業所番号/住所 -> 座標・URL ----------
 async function buildWamCoordMap() {
+  const WAM_CACHE = wamCache();
   fs.mkdirSync(WAM_CACHE, { recursive: true });
+  let loaded = 0;
   const byNo = new Map();
   const byAddr = new Map();
   const urlByNo = new Map(); // 事業所番号 -> 公式サイトURL（事業所URL優先、無ければ法人URL）
@@ -275,13 +303,14 @@ async function buildWamCoordMap() {
     const csv = path.join(WAM_CACHE, `csvdownload0${num}.csv`);
     if (!fs.existsSync(zip) && !fs.existsSync(csv)) {
       try {
-        await httpGet(`${WAM_BASE}/sfkopendata_${WAM_VERSION}_${num}.zip`, zip);
-      } catch (e) { continue; }
+        await httpGet(`${wamBase()}/sfkopendata_${WAM_VERSION}_${num}.zip`, zip);
+      } catch (e) { console.log(`   WARN WAM ${num} 取得失敗 (${e.message})`); continue; }
     }
     if (!fs.existsSync(csv) && fs.existsSync(zip)) {
       try { execSync(`unzip -o -q "${zip}" -d "${WAM_CACHE}"`); } catch (e) { continue; }
     }
     if (!fs.existsSync(csv)) continue;
+    loaded++;
     const rows = parseCsv(fs.readFileSync(csv, "utf8"));
     const H = rows[0];
     const cNo = H.indexOf("事業所番号");
@@ -306,6 +335,13 @@ async function buildWamCoordMap() {
         urlByNo.set(no, url);
       }
     }
+  }
+  // WAMが取れないまま続けると、隣接市町が丸ごと消え座標もほぼ全件ジオコーディング頼みになる。
+  // 劣化したデータを公開しないよう、ここで止める（自動更新ではジョブ失敗として通知される）。
+  if (loaded < WAM_NUMS.length / 2 || byNo.size === 0) {
+    throw new Error(
+      `WAM ${WAM_VERSION} の読み込みが不十分です（${loaded}/${WAM_NUMS.length} 種別, 座標 ${byNo.size} 件）`
+    );
   }
   return { byNo, byAddr, urlByNo };
 }
@@ -342,7 +378,7 @@ function collectAdjacentFacilities(excludeBizNos) {
   const out = [];
   const seen = new Set();
   for (const num of WAM_NUMS) {
-    const csv = path.join(WAM_CACHE, `csvdownload0${num}.csv`);
+    const csv = path.join(wamCache(), `csvdownload0${num}.csv`);
     if (!fs.existsSync(csv)) continue;
     const rows = parseCsv(fs.readFileSync(csv, "utf8"));
     const H = rows[0];
@@ -524,6 +560,7 @@ async function main() {
     `ジオコーダ: ${GOOGLE_KEY ? "Google Geocoding API（高精度）" : "国土地理院 GSI（無料）"}`
   );
   console.log("① WAMの座標テーブルを構築中...");
+  await resolveWamVersion();
   const { byNo: wamByNo, byAddr: wamByAddr, urlByNo: wamUrlByNo } = await buildWamCoordMap();
   console.log(`   WAM座標: 事業所番号 ${wamByNo.size} / 住所 ${wamByAddr.size} / URL ${wamUrlByNo.size}`);
 

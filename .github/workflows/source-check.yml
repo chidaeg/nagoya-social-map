@@ -1,0 +1,49 @@
+name: Source check (指定・廃止の取り込み状況)
+
+# 毎週、指定・廃止情報の取り込みが回っているかを scripts/check-sources.js で確認する。
+# - 愛知県（半自動）: 今月分が未取り込みなら、手順を書いた Issue を立てて知らせる
+# - 名古屋市（自動）: ウェルネット・公報・定期再生成が止まっていれば Issue で知らせる
+# 対応が済む（check-sources.js の出力が空になる）と、次の実行で Issue を自動で閉じる。
+on:
+  schedule:
+    - cron: "0 0 * * 1" # 毎週月曜 00:00 UTC（= 09:00 JST）
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  actions: read # 定期再生成の最終成功日時を見るため
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LABEL: 定期確認
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: 取り込み状況を確認
+        run: |
+          export LAST_REGEN="$(gh run list --workflow regenerate-data.yml --status success --limit 1 --json createdAt -q '.[0].createdAt' || true)"
+          node scripts/check-sources.js > report.md
+          cat report.md
+
+      - name: Issue を立てる／更新する／閉じる
+        run: |
+          gh label create "$LABEL" --color FBCA04 --description "指定・廃止の取り込みの定期確認" 2>/dev/null || true
+          OPEN=$(gh issue list --label "$LABEL" --state open --limit 1 --json number -q '.[0].number')
+          if [ -s report.md ]; then
+            printf '%s\n\n---\n（%s の定期確認で自動作成。対応が済むと次の定期確認で自動的に閉じます）\n' "$(cat report.md)" "$(TZ=Asia/Tokyo date +%Y-%m-%d)" > body.md
+            if [ -n "$OPEN" ]; then
+              gh issue edit "$OPEN" --body-file body.md
+            else
+              gh issue create --title "【定期確認】指定・廃止情報の取り込み" --label "$LABEL" --body-file body.md
+            fi
+          elif [ -n "$OPEN" ]; then
+            gh issue close "$OPEN" --comment "定期確認で問題が無くなったため閉じます（$(TZ=Asia/Tokyo date +%Y-%m-%d)）。"
+          fi

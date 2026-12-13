@@ -279,11 +279,18 @@ async function syncNagoyaEvents() {
     }
   } catch (e) { console.log(`   WARN ウェルネットの新規指定を取得できず: ${e.message}`); }
 
-  // ② 公報の廃止告示（当年の号の一覧。号ページは公開後に変わらないので一度読めば済む）
+  // ② 公報の廃止告示（号ページは公開後に変わらないので一度読めば済む）
+  // 号一覧は年度ごと（4月始まり）。年度替わり直後に前年度末の号を取りこぼさないよう、
+  // 現年度の一覧に加えて直前の年度の一覧（YYYY_rg/index.html の最新）も読む。
   try {
-    const issues = links(await get(KOUHOU_INDEX), KOUHOU_INDEX)
+    const top = links(await get(KOUHOU_INDEX), KOUHOU_INDEX);
+    const prevIndex = top.map((l) => l.href).filter((h) => /\/\d{4}_rg\/index\.html$/.test(h)).sort().pop();
+    const pages = [...top];
+    if (prevIndex) pages.push(...links(await get(prevIndex), prevIndex));
+    const issues = pages
       .filter((l) => /\/\d{4}_rg\/\d{8}_rg\.html$/.test(l.href))
-      .map((l) => l.href).filter((v, i, a) => a.indexOf(v) === i).sort();
+      .map((l) => l.href).filter((v, i, a) => a.indexOf(v) === i).sort()
+      .filter((u) => u.match(/(\d{8})_rg/)[1] >= "20260401"); // これより前は運用開始前（backfill 対象外）
     let read = 0;
     for (const url of issues) {
       if (sources.processed[url]) continue;

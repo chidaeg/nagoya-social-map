@@ -23,6 +23,10 @@ jobs:
           # build-data.js は 22 でも問題なく動作。
           node-version: "22"
 
+      # 名古屋市の新規指定一覧・公報の廃止告示（PDF）を読むため
+      - name: pdftotext を用意
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+
       - name: 事業所データを再生成（Google高精度ジオコーディング）
         env:
           # GitHub Secrets に登録した②の秘密キー。未設定なら build-data.js は
@@ -32,10 +36,11 @@ jobs:
 
       - name: 変更があればコミット＆プッシュ
         run: |
-          if [ -n "$(git status --porcelain data/facilities.json data/changes.json)" ]; then
+          FILES="data/facilities.json data/changes.json data/nagoya-events.tsv data/nagoya-sources.json"
+          if [ -n "$(git status --porcelain $FILES)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add data/facilities.json data/changes.json
+            git add $FILES
             git commit -m "data: 定期再生成（Google Geocoding, $(date -u +%Y-%m-%d) UTC）"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"

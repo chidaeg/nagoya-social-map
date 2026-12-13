@@ -1,0 +1,443 @@
+# 名古屋市の新規指定(s)・廃止(h)の記録（scripts/nagoya-sources.js が自動で追記する。手で編集しない）
+# 列: 種別	日付	事業所番号	サービス名	事業所名	住所	電話	法人	出典
+s	2026-12-01	2316102421	居宅介護	訪問サポート みちしるべ	名古屋市中区錦三丁目10番14号協和錦ビル4階	052-953-5460	田崎FPサービス株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2316102421	重度訪問介護	訪問サポート みちしるべ	名古屋市中区錦三丁目10番14号協和錦ビル4階	052-953-5460	田崎FPサービス株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2316402409	居宅介護	インザライフ訪問介護	名古屋市天白区平針三丁目1902番地すが弥ビル102	052-990-4952	株式会社プレジャー	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2316402409	重度訪問介護	インザライフ訪問介護	名古屋市天白区平針三丁目1902番地すが弥ビル102	052-990-4952	株式会社プレジャー	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2317302558	同行援護	訪問介護テラス	名古屋市北区若葉通5丁目18番地の3平安フジハイツ4C	070-8911-1948	一般社団法人カナデリア.	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2310102591	居宅介護	ヘルパーステーションおこのみ	名古屋市中村区京田町3丁目55番地の3	052-446-8601	株式会社つむぎ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2310102591	重度訪問介護	ヘルパーステーションおこのみ	名古屋市中村区京田町3丁目55番地の3	052-446-8601	株式会社つむぎ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2310202375	居宅介護	ヘルパーステーションウェル	名古屋市西区香呑町5丁目65番地レジデンスアイズ502	080-7688-7640	エスバイエス株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311302984	居宅介護	&K	名古屋市中川区荒子一丁目8番地	052-307-8229	株式会社京	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311302984	重度訪問介護	&K	名古屋市中川区荒子一丁目8番地	052-307-8229	株式会社京	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311302992	居宅介護	訪問介護 tonari	名古屋市中川区高畑五丁目227番地	052-304-7740	株式会社Pinky	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311302992	重度訪問介護	訪問介護 tonari	名古屋市中川区高畑五丁目227番地	052-304-7740	株式会社Pinky	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2318002348	居宅介護	アンド訪問介護ステーション	名古屋市名東区望が丘310番地コーポ玉山206号	052-737-1636	株式会社グラティア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2318002348	重度訪問介護	アンド訪問介護ステーション	名古屋市名東区望が丘310番地コーポ玉山206号	052-737-1636	株式会社グラティア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311303008	居宅介護	Stars名古屋事業所	名古屋市中川区服部五丁目520番地ありあんす201号	050-5574-3910	株式会社Stars	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311303008	重度訪問介護	Stars名古屋事業所	名古屋市中川区服部五丁目520番地ありあんす201号	050-5574-3910	株式会社Stars	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2318502388	居宅介護	ケアリッツ鳴海	名古屋市緑区曽根二丁目8番地グレイスSONEⅡ-403	052-825-7014	株式会社ケアリッツ・アンド・パートナーズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2317302608	居宅介護	ケアリッツ味鋺	名古屋市北区楠味鋺五丁目2531番地楠味鋺貸事務所2階	052-908-0403	株式会社ケアリッツ・アンド・パートナーズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2317201032	居宅介護	リヴ訪問介護ステーション	名古屋市東区白壁三丁目8番2号エクセル白壁102	052-908-0729	株式会社リヴ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2317201032	重度訪問介護	リヴ訪問介護ステーション	名古屋市東区白壁三丁目8番2号エクセル白壁102	052-908-0729	株式会社リヴ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2310102104	行動援護	訪問介護事業所榮福ケア名古屋本店	名古屋市中村区名駅二丁目36番2号協和ビル305	052-485-7540	株式会社榮福ケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311303024	居宅介護	訪問介護ステーブルコネクト	名古屋市中川区八田本町11番地の2シティライフ八田3A号	052-990-3227	合同会社ステーブル	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311303024	重度訪問介護	訪問介護ステーブルコネクト	名古屋市中川区八田本町11番地の2シティライフ八田3A号	052-990-3227	合同会社ステーブル	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311303016	生活介護	生活介護Bee	名古屋市中川区荒子二丁目150番地	052-655-5322	株式会社シルバーステーション	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2318502396	生活介護	ラポリア名古屋浦里	名古屋市緑区浦里一丁目98番地	052-838-6075	株式会社ビオネスト	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311201699	短期入所	スマイルはうす名古屋(短期入所)	名古屋市港区小碓一丁目297番地	052-387-5552	RJソーシャルケア名古屋株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2311401190	短期入所	シルバーピアみずほ(共生型短期入所)	名古屋市瑞穂区明前町15番17号	052-819-0012	社会福祉法人長寿会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2310102468	就労継続支援A型	イルミナカレッジ名古屋駅前校	名古屋市中村区則武一丁目3番8号野村新名古屋ビル402	052-414-7061	株式会社イルミナ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2318002355	就労継続支援B型	Quest	名古屋市名東区一社二丁目45番地ロイヤルビル101	090-9900-7986	株式会社LEN	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2327300477	共同生活援助	BLUE SKY	名古屋市北区川中町6番36号	080-8253-9429	株式会社ウィング	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2331100236	特定相談支援	相談支援じんと	名古屋市熱田区六番二丁目14番13号MOWAビル5A号室	080-8955-1587	一般社団法人じぶんじく	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2371100229	障害児相談支援	相談支援じんと	名古屋市熱田区六番二丁目14番13号MOWAビル5A号室	080-8955-1587	一般社団法人じぶんじく	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2366131205	移動支援	訪問サポート みちしるべ	名古屋市中区錦三丁目10番14号協和錦ビル4階	052-953-5460	田崎FPサービス株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2360231217	移動支援	ヘルパーステーション ウェル	名古屋市西区香呑町5丁目65番地レジデンスアイズ502	080-7688-7640	エスバイエス株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2367331226	移動支援	訪問介護事業所ホビー	名古屋市北区上飯田北町1丁目1番地の15	052-908-1301	株式会社ホビーライフ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-12-01	2367231236	移動支援	リヴ訪問介護ステーション	名古屋市東区白壁三丁目8番2号エクセル白壁102	052-908-0729	株式会社リヴ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026113000025/file_contents/20261201ichiran.pdf
+s	2026-11-01	2317200943	同行援護	天仁介護	名古屋市東区相生町80番地足立ビル201	090-2929-0638	株式会社天仁	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602734	居宅介護	ホームケアNOVA	名古屋市守山区新城24番16号シーズンコート小幡1階西側	052-778-7835	株式会社かがやき	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602734	重度訪問介護	ホームケアNOVA	名古屋市守山区新城24番16号シーズンコート小幡1階西側	052-778-7835	株式会社かがやき	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602734	同行援護	ホームケアNOVA	名古屋市守山区新城24番16号シーズンコート小幡1階西側	052-778-7835	株式会社かがやき	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317302574	居宅介護	訪問介護mano A mano	名古屋市北区西味鋺三丁目220番地ジーライズ西味鋺B棟101	052-982-6675	株式会社明日	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317302574	重度訪問介護	訪問介護mano A mano	名古屋市北区西味鋺三丁目220番地ジーライズ西味鋺B棟101	052-982-6675	株式会社明日	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317302574	同行援護	訪問介護mano A mano	名古屋市北区西味鋺三丁目220番地ジーライズ西味鋺B棟101	052-982-6675	株式会社明日	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317302574	行動援護	訪問介護mano A mano	名古屋市北区西味鋺三丁目220番地ジーライズ西味鋺B棟101	052-982-6675	株式会社明日	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602742	居宅介護	訪問介護 悠久	名古屋市守山区桔梗平二丁目1201番地スカイパーク101号室	052-737-8433	株式会社Pecall	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602742	重度訪問介護	訪問介護 悠久	名古屋市守山区桔梗平二丁目1201番地スカイパーク101号室	052-737-8433	株式会社Pecall	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2311302968	居宅介護	居宅介護事業所Go	名古屋市中川区万場四丁目910番地アーバンライフ201	052-414-7440	一般社団法人福祉のチカラ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2311302968	重度訪問介護	居宅介護事業所Go	名古屋市中川区万場四丁目910番地アーバンライフ201	052-414-7440	一般社団法人福祉のチカラ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2316402383	居宅介護	プレシア介護センター天白池場	名古屋市天白区池場四丁目1106番地	052-893-9296	株式会社フォース	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2316402383	重度訪問介護	プレシア介護センター天白池場	名古屋市天白区池場四丁目1106番地	052-893-9296	株式会社フォース	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2310202359	居宅介護	杉の木ヘルパーステーション	名古屋市西区天神山町5番1号	052-522-6828	株式会社ひまわりケアサービス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2310202359	重度訪問介護	杉の木ヘルパーステーション	名古屋市西区天神山町5番1号	052-522-6828	株式会社ひまわりケアサービス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602767	居宅介護	ラブド訪問介護	名古屋市守山区幸心三丁目1115番地	052-725-8102	株式会社ラブドワン	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602767	重度訪問介護	ラブド訪問介護	名古屋市守山区幸心三丁目1115番地	052-725-8102	株式会社ラブドワン	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2310102583	居宅介護	医心館 訪問介護ステーション 本陣	名古屋市中村区上ノ宮町2丁目4番地の1	052-446-8523	株式会社アンビス西日本	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2310102583	重度訪問介護	医心館 訪問介護ステーション 本陣	名古屋市中村区上ノ宮町2丁目4番地の1	052-446-8523	株式会社アンビス西日本	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2316201348	居宅介護	医心館 訪問介護ステーション 八事南山	名古屋市昭和区南山町22番地の11	052-875-8257	株式会社アンビス西日本	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2316201348	重度訪問介護	医心館 訪問介護ステーション 八事南山	名古屋市昭和区南山町22番地の11	052-875-8257	株式会社アンビス西日本	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317302590	居宅介護	医心館 訪問介護ステーション 大曽根	名古屋市北区大曽根四丁目10番17号	052-325-2360	株式会社アンビス西日本	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317302590	重度訪問介護	医心館 訪問介護ステーション 大曽根	名古屋市北区大曽根四丁目10番17号	052-325-2360	株式会社アンビス西日本	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317201024	居宅介護	医心館 訪問介護ステーション 千種	名古屋市東区葵三丁目13番11号	052-325-2850	株式会社アンビス西日本	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317201024	重度訪問介護	医心館 訪問介護ステーション 千種	名古屋市東区葵三丁目13番11号	052-325-2850	株式会社アンビス西日本	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602759	居宅介護	ヘルパーステーション Road	名古屋市守山区森孝一丁目1711番地サカイビルFace-M 3階A号室	052-799-4085	株式会社優結	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602759	重度訪問介護	ヘルパーステーション Road	名古屋市守山区森孝一丁目1711番地サカイビルFace-M 3階A号室	052-799-4085	株式会社優結	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602759	同行援護	ヘルパーステーション Road	名古屋市守山区森孝一丁目1711番地サカイビルFace-M 3階A号室	052-799-4085	株式会社優結	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317602759	行動援護	ヘルパーステーション Road	名古屋市守山区森孝一丁目1711番地サカイビルFace-M 3階A号室	052-799-4085	株式会社優結	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2316402391	短期入所	アビリティホーム天白池見	名古屋市天白区池見二丁目260番地	052-746-0237	株式会社アビリティサポート	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2318002330	短期入所	グループホームMYS大針	名古屋市名東区大針三丁目5番地シャンポール大針Ⅱ203号室、205号室、207号室、306号室、307号室、402号室、503号室	070-1617-5805	株式会社NBA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2318502370	短期入所	kindハウス緑	名古屋市緑区神沢三丁目702番地	052-838-9681	株式会社nextケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2310202367	就労継続支援A型	ほまれの家 名古屋駅前店	名古屋市西区名駅二丁目25番3号ハイネスト浜島2階 CD号室	050-5574-5212	株式会社京	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2311302976	就労継続支援A型	アリーチェ	名古屋市中川区川前町21番地	052-756-2285	株式会社アリーチェ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2318001431	就労継続支援B型	就労支援リセ	名古屋市名東区社台三丁目177番地	052-726-9090	合同会社ロピタル・リセ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2310102575	就労継続支援B型	いちご	名古屋市中村区牛田通1丁目17番地牛田通店舗2階	052-433-4730	株式会社ガイアカンパニー	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2311101048	就労継続支援B型	就労継続支援B型事業所夢尊ワークス熱田	名古屋市熱田区白鳥二丁目2番12号アオイビル1階2階	052-740-7822	株式会社プリペアド	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2316201330	就労継続支援B型	ごえん	名古屋市昭和区福江三丁目4番14号	052-746-6855	株式会社あん	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317101836	就労継続支援B型	イムオム本山	名古屋市千種区猫洞通5丁目12番地couleurs motoyama1階	052-753-7678	株式会社IMOM	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2316102413	就労継続支援B型	eterno secondz	名古屋市中区栄五丁目25番26号Pace Palazzo1階	080-1623-1986	株式会社Eterno	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2317302582	就労継続支援B型	MUGUET名古屋	名古屋市北区大曽根二丁目11番5号エスポワール大成1A	090-4850-0555	usbe株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2311101055	就労継続支援B型	アルーナ金山	名古屋市熱田区桜田町4番10号榊原ビル2階	052-414-4999	株式会社アルーナ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2321200376	共同生活援助	カームラ小賀須	名古屋市港区小賀須二丁目203番地	052-387-7261	合同会社シンメディケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2320200328	共同生活援助	イーフォレスト庄内	名古屋市西区南川町139番地	070-1630-6300	一般社団法人イーフォレスト	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2328100280	共同生活援助	tocotoco home名古屋	名古屋市南区北頭町4丁目23番地	052-614-5525	株式会社あいのぬくもり	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2327300469	共同生活援助	グループホームこはく	名古屋市北区池花町202番地	052-325-2252	株式会社T-KEI	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2367331168	移動支援	訪問介護mano A mano	名古屋市北区西味鋺三丁目220番地ジーライズ西味鋺B棟101	052-982-6675	株式会社明日	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2361331180	移動支援	居宅介護事業所Go	名古屋市中川区万場四丁目910番地アーバンライフ201	052-414-7440	一般社団法人福祉のチカラ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2366131171	移動支援	らぐじゅありーすたいる・びゅーてぃー	名古屋市中区丸の内二丁目15番12号-2 ザ・テラス丸の内303号室	090-4185-4786	株式会社Luxury Style-Beauty	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-11-01	2367631195	移動支援	ヘルパーステーション Road	名古屋市守山区森孝一丁目1711番地サカイビルFace-M 3階A号室	052-799-4085	株式会社優結	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026102900039/file_contents/20261101ichiran.pdf
+s	2026-10-01	2318502354	居宅介護	ヘルパーステーション 陽	名古屋市緑区桶狭間052-829-1012森前1106番地	052-626-5306	株式会社YUKAIGO	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2318502354	重度訪問介護	ヘルパーステーション 陽	名古屋市緑区桶狭間052-829-1012森前1106番地	052-626-5306	株式会社YUKAIGO	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2318002314	居宅介護	Life3	名古屋市名東区上社二丁目197番地 052-737-8030アイビーヒルズ本郷201号室	052-737-8033	合同会社Beehappy	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2318002314	重度訪問介護	Life3	名古屋市名東区上社二丁目197番地 052-737-8030アイビーヒルズ本郷201号室	052-737-8033	合同会社Beehappy	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2311302943	居宅介護	訪問介護リベル 名古屋荒子	名古屋市中川区小本052-355-9200本町3丁目66番地	052-355-9201	株式会社リベルケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2311302943	重度訪問介護	訪問介護リベル 名古屋荒子	名古屋市中川区小本052-355-9200本町3丁目66番地	052-355-9201	株式会社リベルケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2310102542	居宅介護	訪問介護はねず	名古屋市中村区横井二丁目10番地 052-526-8962ロイヤルマンション横井301	052-526-8963	合同会社パーシスト	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2310102542	重度訪問介護	訪問介護はねず	名古屋市中村区横井二丁目10番地 052-526-8962ロイヤルマンション横井301	052-526-8963	合同会社パーシスト	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2311301036	同行援護	ぽかぽかケアサポート	名古屋市中川区荒子052-398-6380五丁目165番地	052-398-6382	株式会社ウィンパートナーズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2311100768	行動援護	訪問ケア TUMUGI	名古屋市熱田区比々野町72番地052-870-3274コーポ魚半マンション702号室	052-870-3287	合同会社結糸	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2316401690	同行援護	訪問介護事業所 笑実	名古屋市守山区瀬古三丁目705番地 052-726-3358メゾンローゼ403号	052-726-3368	S´appuyer株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2316201322	居宅介護	ヘルパーステーションすず	名古屋市昭和区隼人町7番地の14052-834-5377プランドールいりなか202号室	052-834-5377	合同会社Esperanza	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2316201322	重度訪問介護	ヘルパーステーションすず	名古屋市昭和区隼人町7番地の14052-834-5377プランドールいりなか202号室	052-834-5377	合同会社Esperanza	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2311201681	居宅介護	おだやかケア港	名古屋市港区西蟹田052-990-29401608番地	052-990-2940	アセット・フロンティア株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2311201681	重度訪問介護	おだやかケア港	名古屋市港区西蟹田052-990-29401608番地	052-990-2940	アセット・フロンティア株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2317302558	居宅介護	訪問介護テラス	名古屋市北区若葉通5丁目18番地の3 070-8911-1948平安フジハイツ4C	052-308-3422	一般社団法人カナデリア.	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2317302558	重度訪問介護	訪問介護テラス	名古屋市北区若葉通5丁目18番地の3 070-8911-1948平安フジハイツ4C	052-308-3422	一般社団法人カナデリア.	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2317302558	行動援護	訪問介護テラス	名古屋市北区若葉通5丁目18番地の3 070-8911-1948平安フジハイツ4C	052-308-3422	一般社団法人カナデリア.	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2311401182	居宅介護	ホームケア土屋名古屋	名古屋市瑞穂区瑞穂通8丁目8番地 050-1808-4472共栄ビル2階	050-6865-4530	株式会社土屋	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2311401182	重度訪問介護	ホームケア土屋名古屋	名古屋市瑞穂区瑞穂通8丁目8番地 050-1808-4472共栄ビル2階	050-6865-4530	株式会社土屋	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2316402375	居宅介護	サニースポット平針 訪問介護事業所	名古屋市天白区平針052-846-9601二丁目306番地	052-846-9606	株式会社チャレンジプラットフォーム	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2316402375	重度訪問介護	サニースポット平針 訪問介護事業所	名古屋市天白区平針052-846-9601二丁目306番地	052-846-9606	株式会社チャレンジプラットフォーム	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2310102559	生活介護	生活介護事業第二つばさ	名古屋市中村区五反052-888-8587城町7丁目17番地	052-888-8587	特定非営利活動法人つばさ福祉会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2317301667	生活介護	スイーピー	名古屋市北区金城町052-325-22924丁目5番地		特定非営利活動法人ポパイ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2316402359	短期入所	ショートステイおはる天白	名古屋市天白区植田052-734-3644山三丁目1106番地		株式会社スプリングヒル	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2318002322	就労継続支援B型	夢尊ワークス引山	名古屋市名東区引山052-880-0919一丁目605番地		株式会社RUMOLA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2317201016	就労継続支援B型	イムオム千種	名古屋市東区葵三丁目17番36号 052-508-9106カーロード・サクラ1階		株式会社IMOM	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2318502362	就労継続支援B型	スマイルらぼ鳴海	名古屋市緑区鳴海町080-4864-4251字宿地29番地の2		ネットオフ株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2316102389	就労継続支援B型	VALOC丸の内	名古屋市中区丸の内二丁目16番23号 052-212-9214CHIYODA丸の内ビル6F		株式会社VALOC	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2311302950	就労継続支援B型	ねこのて	名古屋市中川区川前052-433-6004町10番地	052-433-6009	株式会社ディーピーサービス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2316102397	就労継続支援B型	アフターネオ大須	名古屋市中区上前津二丁目12番1号 070-4532-2622上前津エフワンビル1階	052-684-9509	有限会社水風社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2316102405	就労継続支援B型	アルーナ丸の内	名古屋市中区丸の内三丁目8番24号 052-414-4999第二西里丸の内ビル2、3階	052-414-7666	株式会社アルーナ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2317302566	就労継続支援B型	BEXUS BASE	名古屋市北区中味鋺052-938-6447二丁目444番地	052-938-6457	株式会社BEXUS	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2316101944	就労定着支援	フェーズワンサポート	名古屋市中区錦二丁目11番27号 052-898-4816TH錦ビル3階	052-308-3998	株式会社フェーズワン	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2321300648	共同生活援助	共同生活援助クラシアスホーム	名古屋市中川区荒子052-304-9954一丁目123番地		株式会社Tenesia	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2338500339	特定相談支援	相談支援ゆいまーる	名古屋市緑区砂田一丁目716番地 070-9477-2894クリスタルサン3D号	052-990-6721	一般社団法人E-Liaison	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2378500314	障害児相談支援	相談支援ゆいまーる	名古屋市緑区砂田一丁目716番地 070-9477-2894クリスタルサン3D号	052-990-6721	一般社団法人E-Liaison	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2367631112	移動支援	ヘルパーステーションみんみん	名古屋市守山区白沢052-890-5355町131番地	052-890-5356	株式会社DADA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2360131128	移動支援	訪問介護はねず	名古屋市中村区横井二丁目10番地 052-526-8962ロイヤルマンション横井301	052-526-8963	合同会社パーシスト	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2360131136	移動支援	ヘルパーステーション KODOU	名古屋市中村区亀島052-459-0630一丁目4番4号	052-459-0631	株式会社ジェネラス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2367331143	移動支援	訪問介護テラス	名古屋市北区若葉通5丁目18番地の3 070-8911-1948平安フジハイツ4C	052-308-3422	一般社団法人カナデリア.	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-10-01	2367131154	移動支援	居宅介護Social GoodAssist	名古屋市千種区今池五丁目2番6号 052-753-8681今池センタービル4階	052-753-8683	合同会社Social Innovation	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026093000015/file_contents/20261001ichiran.pdf
+s	2026-09-01	2318502339	居宅介護	みどり訪問介護のミライ	名古屋市緑区青山二丁目221番地ヴィラ青山坂101	052-825-9723	株式会社MIRAI	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2318502339	重度訪問介護	みどり訪問介護のミライ	名古屋市緑区青山二丁目221番地ヴィラ青山坂101	052-825-9723	株式会社MIRAI	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2316201306	居宅介護	訪問介護つばさ翔	名古屋市昭和区円上町15番19号	052-766-7152	JYD株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2316201306	重度訪問介護	訪問介護つばさ翔	名古屋市昭和区円上町15番19号	052-766-7152	JYD株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317602718	居宅介護	ヘルパーステーション ココン	名古屋市守山区大森五丁目116番地寺尾ビル303号室	052-977-7393	株式会社ヘスティア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317602718	重度訪問介護	ヘルパーステーション ココン	名古屋市守山区大森五丁目116番地寺尾ビル303号室	052-977-7393	株式会社ヘスティア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2310200247	行動援護	サポートハウスとものや	名古屋市西区上小田井二丁目101番地グランドール緑地公園202号室	052-325-8385	特定非営利活動法人福祉発信基地友の家	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2311302935	居宅介護	訪問介護ほしあかり	名古屋市中川区八田本町11番地の2シティーライフ八田3D	052-990-3588	合同会社SEIKA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2311302935	重度訪問介護	訪問介護ほしあかり	名古屋市中川区八田本町11番地の2シティーライフ八田3D	052-990-3588	合同会社SEIKA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317201008	居宅介護	玖久凪	名古屋市東区泉三丁目10番1号ケイズマンション泉4A	052-717-1726	一般社団法人セントバーナード	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317201008	重度訪問介護	玖久凪	名古屋市東区泉三丁目10番1号ケイズマンション泉4A	052-717-1726	一般社団法人セントバーナード	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2311302471	同行援護	訪問介護 いっぽ	名古屋市中川区大地334番地サンケイ第二ビル2階201号室	052-756-3099	合同会社ワイティアイ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2311302471	行動援護	訪問介護 いっぽ	名古屋市中川区大地334番地サンケイ第二ビル2階201号室	052-756-3099	合同会社ワイティアイ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317302533	居宅介護	まごころ	名古屋市北区稚児宮通1丁目51番地川出ビル3B	070-1510-7442	合同会社Roca	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317302533	重度訪問介護	まごころ	名古屋市北区稚児宮通1丁目51番地川出ビル3B	070-1510-7442	合同会社Roca	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2318002090	行動援護	パプリカ居宅訪問介護名古屋名東	名古屋市名東区一社四丁目114番地の1シャンテニエ2G	052-715-7861	株式会社AHP	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317101828	居宅介護	訪問介護ぶんぶく もとやま	名古屋市千種区橋本町3丁目15番地エステイト桐原101号室	052-734-9381	株式会社アールズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317101828	重度訪問介護	訪問介護ぶんぶく もとやま	名古屋市千種区橋本町3丁目15番地エステイト桐原101号室	052-734-9381	株式会社アールズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317302541	居宅介護	訪問介護事業所ホビー	名古屋市北区上飯田北町1丁目1番地の15	052-908-1301	株式会社ホビーライフ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317302541	重度訪問介護	訪問介護事業所ホビー	名古屋市北区上飯田北町1丁目1番地の15	052-908-1301	株式会社ホビーライフ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2318002298	居宅介護	四季の華訪問介護センター星が丘	名古屋市名東区高間町64番地	052-704-6120	コーディアルケア株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2310102518	生活介護	生活介護「椿」	名古屋市中村区白子町2丁目7番地	052-433-7332	株式会社マルヨシ佐藤	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2311302000	生活介護	チャレンジworksチャンス	名古屋市中川区新家二丁目1901番地	052-446-8670	合同会社アポロン	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2318502347	短期入所	ゆずはなの家 はなれ	名古屋市緑区作の山町81番地の3	052-720-8685	株式会社トリニティーアシスト	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2311101030	就労移行支援	パッソ熱田校	名古屋市熱田区神宮三丁目7番26号たから神宮ビル7階	052-678-8277	株式会社LITALICOパートナーズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2311101030	就労定着支援	パッソ熱田校	名古屋市熱田区神宮三丁目7番26号たから神宮ビル7階	052-678-8277	株式会社LITALICOパートナーズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2311101030	就労選択支援	パッソ熱田校	名古屋市熱田区神宮三丁目7番26号たから神宮ビル7階	052-678-8277	株式会社LITALICOパートナーズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2316102355	就労継続支援B型	わーくdeみのりあ金山	名古屋市中区正木四丁目8番13号金山フクマルビル4F	052-228-3245	株式会社クレイドル	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317101810	就労継続支援B型	でじるみ名古屋星ケ丘	名古屋市千種区星ヶ丘元町15番22号星ヶ丘元町ビル1F	052-781-0700	一般社団法人ミライ福祉パートナーズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2317602726	就労継続支援B型	リズノマ小六	名古屋市守山区小六町5番18号	052-715-3688	株式会社YSKD	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2310102526	就労継続支援B型	GOOD MONDAY	名古屋市中村区沖田町390番地沖田町オフィスビル3F	052-482-8055	株式会社ネバータップ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2310102534	就労継続支援B型	ぶるーむ	名古屋市中村区烏森町2丁目44番地フタムラハイツ102号室・103号室	052-768-6550	株式会社TEAL GROW	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2318101611	就労継続支援B型	就労継続支援B型事業所はじまりの木	名古屋市南区道徳新町5丁目1番地パークテラス道徳100号室	050-8893-1399	合同会社Lu・mira Japan	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2311101022	就労継続支援B型	パッソ工房	名古屋市熱田区横田一丁目11番6号フジ神宮ビル2階	052-678-3398	株式会社LITALICOパートナーズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2316201314	就労継続支援B型	就労継続支援B型事業所ライラック	名古屋市昭和区川名町4丁目20番地Shueiスペース24 2階	052-734-2113	株式会社ライラック	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2327600603	共同生活援助	CASA COSMOS	名古屋市守山区大字中志段味字曲畷2452番地13	052-685-2676	COSMOS合同会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2321200368	共同生活援助	グループホーム海の家	名古屋市港区宝神町字会所裏724番地の50	052-870-9725	合同会社エイト	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2326100076	共同生活援助	グループホームMYS丸の内	名古屋市中区丸の内一丁目7番37号シルクビル	070-8984-0439	アンレーヴプラス株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2320100478	共同生活援助	さくら八社	名古屋市中村区八社二丁目164番地県営中村住宅1棟 207号、208号	052-413-2112	一般社団法人さくら	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2328100272	共同生活援助	ハッピースマイル	名古屋市南区丹後通3丁目4番地の2テラスレジデンス名古屋星崎505号室	052-890-5581	合同会社真誠	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2316102363	短期入所	看護小規模多機能型居宅介護ゆるり・あ	名古屋市中区千代田二丁目8番7号	052-212-9361	株式会社ジェネラス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2316102371	短期入所	小規模多機能型居宅介護ねもころ	名古屋市中区千代田二丁目16番28号グラシア2号館7階	052-238-2717	株式会社ジェネラス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2316402342	短期入所	小規模多機能型居宅介護ゆるり・あ	名古屋市天白区一本松二丁目501番地	052-800-0568	株式会社ジェネラス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2331400131	特定相談支援	相談支援事業所さんぽ	名古屋市瑞穂区上坂町1丁目19番地NTYビル2A号室	050-1720-6055	株式会社一歩二歩	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2366231070	移動支援	訪問介護つばさ翔	名古屋市昭和区円上町15番19号	052-766-7152	JYD株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2360231084	移動支援	ヘルパーステーションmoonlit.	名古屋市西区新道一丁目1番1号SS23ビル4A号室	052-433-8712	株式会社moonlit.	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2367231095	移動支援	玖久凪	名古屋市東区泉三丁目10番1号ケイズマンション泉4A	052-717-1726	一般社団法人セントバーナード	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-09-01	2367331101	移動支援	まごころ	名古屋市北区稚児宮通1丁目51番地川出ビル3B	070-1510-7442	合同会社Roca	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026082700049/file_contents/20260901ichiran.pdf
+s	2026-08-01	2310102476	居宅介護	ウィズ訪問介護ステーション 中村	名古屋市中村区並木一丁目316番地サンハイツふじ103	090-4269-2916	株式会社ウィズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2310102476	重度訪問介護	ウィズ訪問介護ステーション 中村	名古屋市中村区並木一丁目316番地サンハイツふじ103	090-4269-2916	株式会社ウィズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2311302901	居宅介護	訪問介護事業所星むすびケア	名古屋市中川区吉津三丁目1403番地ファミールコダマ2-101	052-462-8446	合同会社ステラケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2311302901	重度訪問介護	訪問介護事業所星むすびケア	名古屋市中川区吉津三丁目1403番地ファミールコダマ2-101	052-462-8446	合同会社ステラケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2311302901	行動援護	訪問介護事業所星むすびケア	名古屋市中川区吉津三丁目1403番地ファミールコダマ2-101	052-462-8446	合同会社ステラケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2311302901	同行援護	訪問介護事業所星むすびケア	名古屋市中川区吉津三丁目1403番地ファミールコダマ2-101	052-462-8446	合同会社ステラケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2317101794	居宅介護	訪問介護ことの葉	名古屋市千種区今池三丁目12番12号TKビル703号室	052-990-2794	株式会社K Leaf	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2317101794	重度訪問介護	訪問介護ことの葉	名古屋市千種区今池三丁目12番12号TKビル703号室	052-990-2794	株式会社K Leaf	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2316402326	居宅介護	訪問介護ステーション永奈	名古屋市天白区原一丁目1603番地の1ウインズ原401号	080-5130-0135	株式会社永奈	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2316402326	重度訪問介護	訪問介護ステーション永奈	名古屋市天白区原一丁目1603番地の1ウインズ原401号	080-5130-0135	株式会社永奈	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2316402326	同行援護	訪問介護ステーション永奈	名古屋市天白区原一丁目1603番地の1ウインズ原401号	080-5130-0135	株式会社永奈	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2317101802	居宅介護	居宅介護Social Good Assist	名古屋市千種区今池五丁目2番6号今池センタービル4階	052-753-8681	合同会社Social Innovation	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2318001696	行動援護	コル訪問介護	名古屋市名東区本郷一丁目21番地の3ユーハウス本郷3A	052-799-4078	合同会社コル訪問介護	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2310102492	居宅介護	あかり訪問介護	名古屋市中村区高道町6丁目11番地3号メゾンミレー306	052-990-2852	アイリス株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2310102492	重度訪問介護	あかり訪問介護	名古屋市中村区高道町6丁目11番地3号メゾンミレー306	052-990-2852	アイリス株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2311302919	居宅介護	ソエルガーデン千音寺訪問介護	名古屋市中川区千音寺四丁目605番地	03-6404-8111	ケアパートナー株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2311302919	重度訪問介護	ソエルガーデン千音寺訪問介護	名古屋市中川区千音寺四丁目605番地	03-6404-8111	ケアパートナー株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2316201249	行動援護	メイワ訪問介護	名古屋市昭和区滝子町19番8号	052-825-6607	メイワケア株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2311302927	居宅介護	よつばヘルパーステーション	名古屋市中川区本前田町284番地	052-685-3477	株式会社錦源	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2318000862	行動援護	訪問介護 風香	名古屋市名東区藤里町1103番地ウインズ藤ヶ丘10A	052-734-2809	合同会社ケアファーム星ヶ丘	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2310202334	生活介護	セブンデイズ日和	名古屋市西区上名古屋三丁目9番8号ボーディン浄心1階	050-5865-0466	特定非営利活動法人セブンデイズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2310102500	短期入所	セブンデイズ中村稲葉地	名古屋市中村区稲葉地本通2丁目14番地	050-5865-0466	特定非営利活動法人セブンデイズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2311101014	就労移行支援	就労移行ITスクール名古屋金山	名古屋市熱田区新尾頭一丁目6番10号第15フクマルビル202	03-5315-4539	就労移行ITスクール名古屋株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2318101603	就労継続支援B型	STEP BASE名古屋南	名古屋市南区星宮町243番地	0566-57-7767	株式会社HEIWA.BK.HD	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2317302509	就労継続支援B型	就労支援事業所えんむすび	名古屋市北区大曽根一丁目16番17号	0587-81-8938	株式会社エンジョイ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2317302517	就労継続支援B型	イムオム大曽根	名古屋市北区山田一丁目1番40号寿ゞやマンション大曽根102	052-218-5657	株式会社IMOM	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2311201673	就労継続支援B型	といろ名古屋港	名古屋市港区明正一丁目243番地	052-303-4450	社会福祉法人栄寿福祉会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2317302525	就労継続支援B型	セブンデイズ作業所北区	名古屋市北区中味鋺三丁目809番地NTT味鋺ビル1階	050-5865-0466	特定非営利活動法人セブンデイズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2310202342	就労継続支援B型	セブンデイズ作業所西区	名古屋市西区浅間一丁目1番20号クラウチビル2階2C号室	050-5865-0466	特定非営利活動法人セブンデイズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2321200350	共同生活援助	絆那	名古屋市港区多加良浦町4丁目199番地	052-389-6880	株式会社Azu.m.u	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2327600512	共同生活援助	ルメルシス守山	名古屋市守山区廿軒家2番4号	03-6820-2803	株式会社F-project	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2328500364	共同生活援助	グループホームHana	名古屋市緑区桶狭間巻山304番地	052-717-8379	一般社団法人Hana	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2328500372	共同生活援助	ぐっとくるホーム	名古屋市緑区長根町13番地	052-323-8860	株式会社ぐっとくるサポート	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2320100460	共同生活援助	セブンデイズ中村稲葉地	名古屋市中村区稲葉地本通2丁目14番地	050-5865-0466	特定非営利活動法人セブンデイズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2330200391	特定相談支援	相談支援事業所依茉	名古屋市西区上名古屋三丁目22番6号	080-3932-0795	一般社団法人アムライズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2370200384	障害児相談支援	相談支援事業所依茉	名古屋市西区上名古屋三丁目22番6号	080-3932-0795	一般社団法人アムライズ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2338000371	特定相談支援	相談支援事業所クロス	名古屋市名東区赤松台105番地	080-3687-6180	一般社団法人クロス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2378000372	障害児相談支援	相談支援事業所クロス	名古屋市名東区赤松台105番地	080-3687-6180	一般社団法人クロス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2338500321	特定相談支援	星の和	名古屋市緑区大高町字高見12番地の2	052-602-8002	一般社団法人育み	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2378500306	障害児相談支援	星の和	名古屋市緑区大高町字高見12番地の2	052-602-8002	一般社団法人育み	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2367131022	移動支援	悠ケア介護支援センター	名古屋市千種区星が丘元町15番27号トーカンマンション星ヶ丘201号	0568-58-4343	株式会社悠ケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2366431035	移動支援	ひかり介護ステーション	名古屋市天白区植田東二丁目902番地シャングリラ102号	052-848-8990	合同会社ひかり	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2361331040	移動支援	訪問介護事業所星むすびケア	名古屋市中川区吉津三丁目1403番地ファミールコダマ2-101	052-462-8446	合同会社ステラケア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2366431050	移動支援	訪問介護ステーション永奈	名古屋市天白区原一丁目1603番地の1ウインズ原401号	080-5130-0135	株式会社永奈	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-08-01	2361331065	移動支援	よつばヘルパーステーション	名古屋市中川区本前田町284番地	052-685-3477	株式会社錦源	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026073000042/file_contents/20260801ichiran.pdf
+s	2026-07-01	2317302491	居宅介護	ケアサポート晴れるや	名古屋市北区如意二丁目25番地の1	052-982-6942	株式会社月光社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2317302491	重度訪問介護	ケアサポート晴れるや	名古屋市北区如意二丁目25番地の1	052-982-6942	株式会社月光社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2317602676	居宅介護	ヘルパーステーション&~	名古屋市守山区村前町160番地長谷川ビル守山2A	080-5297-6445	合同会社SA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2318002280	居宅介護	かのん	名古屋市名東区八前一丁目202番地京和コーポ301号室	052-715-3735	株式会社UTA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2318002280	重度訪問介護	かのん	名古屋市名東区八前一丁目202番地京和コーポ301号室	052-715-3735	株式会社UTA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2318002280	行動援護	かのん	名古屋市名東区八前一丁目202番地京和コーポ301号室	052-715-3735	株式会社UTA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2318002280	同行援護	かのん	名古屋市名東区八前一丁目202番地京和コーポ301号室	052-715-3735	株式会社UTA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2317602668	行動援護	訪問介護 わん	名古屋市守山区新守山1422番地の5	052-737-6432	株式会社Dignity	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2318502321	居宅介護	えるらいふ ~かみさまのいのち~	名古屋市緑区浦里五丁目358番地近藤ビル306	052-693-8682	一般社団法人ワンネス福祉会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2318502321	重度訪問介護	えるらいふ ~かみさまのいのち~	名古屋市緑区浦里五丁目358番地近藤ビル306	052-693-8682	一般社団法人ワンネス福祉会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2318502321	同行援護	えるらいふ ~かみさまのいのち~	名古屋市緑区浦里五丁目358番地近藤ビル306	052-693-8682	一般社団法人ワンネス福祉会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2311302877	居宅介護	リタラス名古屋千音寺	名古屋市中川区服部五丁目520番地ありあんす201号	050-5574-3910	株式会社リタラス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2311302877	重度訪問介護	リタラス名古屋千音寺	名古屋市中川区服部五丁目520番地ありあんす201号	050-5574-3910	株式会社リタラス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2310102377	行動援護	訪問介護こんぺいとう名古屋	名古屋市中村区上ノ宮町1丁目2番地藤井ビル401号	052-462-9854	株式会社Baddix	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2310102377	同行援護	訪問介護こんぺいとう名古屋	名古屋市中村区上ノ宮町1丁目2番地藤井ビル401号	052-462-9854	株式会社Baddix	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316102330	居宅介護	結の和ケアステーション	名古屋市中区栄四丁目15番14号栄ハイホーム801	052-559-1868	辛亥合同会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316102330	重度訪問介護	結の和ケアステーション	名古屋市中区栄四丁目15番14号栄ハイホーム801	052-559-1868	辛亥合同会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2311101006	居宅介護	ゆめかケア 名古屋	名古屋市熱田区金山町一丁目2番8号ジャルダン金山7B号室	052-766-7505	株式会社ゆめか	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2311101006	重度訪問介護	ゆめかケア 名古屋	名古屋市熱田区金山町一丁目2番8号ジャルダン金山7B号室	052-766-7505	株式会社ゆめか	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2311101006	行動援護	ゆめかケア 名古屋	名古屋市熱田区金山町一丁目2番8号ジャルダン金山7B号室	052-766-7505	株式会社ゆめか	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2311101006	同行援護	ゆめかケア 名古屋	名古屋市熱田区金山町一丁目2番8号ジャルダン金山7B号室	052-766-7505	株式会社ゆめか	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2317200992	生活介護	クリエイト大曽根	名古屋市東区矢田四丁目8番2号	052-725-7880	社会福祉法人名古屋ライトハウス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2318101595	短期入所	ドーミトリーあちゃ	名古屋市南区中江二丁目4番20号	052-720-4872	NPO法人みはらしだい	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316402318	短期入所	短期入所 名古屋原	名古屋市天白区原二丁目1318番地	052-893-7075	ソーシャルインクルー株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316402300	短期入所	短期入所 相生山INN	名古屋市天白区久方一丁目65番地の2久方一丁目ビル1F	052-846-8607	特定非営利活動法人医療・保健・福祉ネット・みらいま	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2310100298	短期入所	ショートステイやまびこ	名古屋市中村区横井一丁目203番地	052-413-2001	社会福祉法人やまびこ福祉会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316201298	就労選択支援	Abbey	名古屋市昭和区前山町3丁目26番地	052-757-5822	株式会社DIPPS	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2317200471	就労選択支援	ノックス	名古屋市東区葵三丁目12番7号AMS葵3 2階CD	052-930-5216	株式会社ユナイテッドユニーク	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316102298	就労移行支援	HAKOBUNEスクール名古屋校	名古屋市中区新栄一丁目37番35号ITビル2階	050-1793-3276	株式会社NewArc	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2310102468	就労移行支援	イルミナカレッジ名古屋駅前校	名古屋市中村区則武一丁目3番8号野村新名古屋ビル402	052-414-7061	株式会社イルミナ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316102348	就労継続支援A型	株式会社ギフテッド	名古屋市中区栄一丁目18番10号ストークビルYMD 1F・2F	050-8894-9071	株式会社ギフテッド	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316102280	就労継続支援B型	サイ校プロジェクト名古屋	名古屋市中区上前津二丁目1番11号上前津光菱ビル3階	052-228-3438	株式会社アマテラス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2310102450	就労継続支援B型	B-STUDIO KASUMORI	名古屋市中村区牛田通4丁目1番地メゾン向陽1階	052-485-4541	株式会社BASE	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316102306	就労継続支援B型	ギャラリーリバーサル	名古屋市中区千代田三丁目31番20号千代田セントラルビル1F	052-322-7655	株式会社シンメー	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2311302885	就労継続支援B型	西日置BASE	名古屋市中川区西日置町10丁目107番地の2	052-354-1880	社会福祉法人フラワー園	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2317101786	就労継続支援B型	彩樹今池	名古屋市千種区今池五丁目9番9号菩提樹ビル2階	052-753-8277	医療法人蓬莱会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2311302893	就労継続支援B型	彩樹高畑サテライト	名古屋市中川区高畑五丁目180番地の1	052-398-5196	医療法人蓬莱会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316102314	就労継続支援B型	就労継続支援B型事業所ジョブキャンプ大須観音駅前	名古屋市中区大須一丁目7番14号パークIMビル4階	052-212-6617	株式会社jobcamp	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2316102322	就労継続支援B型	就労継続支援B型事業所ディライト	名古屋市中区新栄二丁目8番18号シティアーク新栄1F	052-684-6384	株式会社delight	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2310102484	就労継続支援B型	アルーナ本陣	名古屋市中村区大秋町1丁目25番地の4	052-414-4999	株式会社アルーナ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2318002306	就労継続支援B型	アルーナ藤が丘	名古屋市名東区藤が丘117番地の1 2階	052-414-4999	株式会社アルーナ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2328000332	共同生活援助	やすらぎ	名古屋市名東区西山本通2丁目12番地エミナンス松岡401・302号室	052-990-6375	株式会社B-FLAT	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2328100264	共同生活援助	ドーミトリーあちゃ	名古屋市南区中江二丁目4番20号	052-720-4872	NPO法人みはらしだい	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2326400450	共同生活援助	ソーシャルインクルーホーム名古屋原	名古屋市天白区原二丁目1318番地	052-893-7075	ソーシャルインクルー株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2338000363	特定相談支援	相談支援事業所しょこら	名古屋市名東区一社一丁目105番地品川ビル201号室	052-439-6020	ICC・I株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2378000364	障害児相談支援	相談支援事業所しょこら	名古屋市名東区一社一丁目105番地品川ビル201号室	052-439-6020	ICC・I株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2338100247	特定相談支援	相談支援事業所 mina mina	名古屋市南区戸部町4丁目11番地ハイム戸部108号	050-8886-3072	一般社団法人パハテノ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2378100230	障害児相談支援	相談支援事業所 mina mina	名古屋市南区戸部町4丁目11番地ハイム戸部108号	050-8886-3072	一般社団法人パハテノ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2338500313	特定相談支援	ゆずはな鳴海	名古屋市緑区鳴海町字白山113番地	080-4395-2290	株式会社トリニティーアシスト	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2378500298	障害児相談支援	ゆずはな鳴海	名古屋市緑区鳴海町字白山113番地	080-4395-2290	株式会社トリニティーアシスト	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2330100328	特定相談支援	相談支援事業所SUNSベクトル	名古屋市中村区岩塚町字神田26番地ヴァンヴェール名古屋101	052-433-6161	一般社団法人SUNS	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2370100329	障害児相談支援	相談支援事業所SUNSベクトル	名古屋市中村区岩塚町字神田26番地ヴァンヴェール名古屋101	052-433-6161	一般社団法人SUNS	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2337100222	特定相談支援	相談支援チョイス池下	名古屋市千種区池下一丁目10番8号リベルテ池下6階605号室	052-753-9103	医療法人蓬莱会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2377100215	障害児相談支援	相談支援チョイス池下	名古屋市千種区池下一丁目10番8号リベルテ池下6階605号室	052-753-9103	医療法人蓬莱会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2331300349	特定相談支援	相談支援チョイス高畑	名古屋市中川区高畑五丁目180番地の1	052-398-5196	医療法人蓬莱会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2371300332	障害児相談支援	相談支援チョイス高畑	名古屋市中川区高畑五丁目180番地の1	052-398-5196	医療法人蓬莱会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2371300324	障害児相談支援	相談支援やまびこ	名古屋市中川区長須賀二丁目35番地	052-413-2106	社会福祉法人やまびこ福祉会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2368530982	移動支援	えるらいふ ~かみさまのいのち~	名古屋市緑区浦里五丁目358番地近藤ビル306	052-693-8682	一般社団法人ワンネス福祉会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2366130991	移動支援	結の和ケアステーション	名古屋市中区栄四丁目15番14号栄ハイホーム801	052-559-1868	辛亥合同会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2361131002	移動支援	ゆめかケア 名古屋	名古屋市熱田区金山町一丁目2番8号ジャルダン金山7B号室	052-766-7505	株式会社ゆめか	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-07-01	2368031015	移動支援	かのん	名古屋市名東区八前一丁目202番地京和コーポ301号室	052-715-3735	株式会社UTA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026063000021/file_contents/20260701ichiran.pdf
+s	2026-06-01	2310201286	行動援護	にじのさと西サービスセンター	名古屋市西区城西四丁目26番20号SKビル弁天1階	03-6721-5440	日本シニアライフ株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2311400960	重度訪問介護	ヘルパーステーションつながる	名古屋市瑞穂区豊岡通1丁目36番地日進ビル203	050-1721-0810	株式会社ハートアロー	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316102264	居宅介護	訪問介護るる	名古屋市中区栄一丁目31番30号パルナス栄503号室	080-3064-4355	株式会社GranttiX	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316102264	重度訪問介護	訪問介護るる	名古屋市中区栄一丁目31番30号パルナス栄503号室	080-3064-4355	株式会社GranttiX	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2311401174	居宅介護	ケアコール桜山	名古屋市瑞穂区亀城町6丁目7番地の1	03-6368-4160	ファミリー・ホスピス株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2318502248	同行援護	訪問介護アルメリア	名古屋市緑区砂田一丁目716番地クリスタルサン 3D号	070-9477-2894	一般社団法人E-Liaison	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316102272	居宅介護	らぐじゅありーすたいる・びゅーてぃー	名古屋市中区丸の内二丁目15番12号-2ザ・テラス丸の内303号室	090-4185-4786	株式会社Luxury Style-Beauty	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316102272	重度訪問介護	らぐじゅありーすたいる・びゅーてぃー	名古屋市中区丸の内二丁目15番12号-2ザ・テラス丸の内303号室	090-4185-4786	株式会社Luxury Style-Beauty	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2317101778	居宅介護	訪問介護ひだまり	名古屋市千種区末盛通1丁目26番地の1パラシオン覚王山704	052-977-7108	合同会社アーク	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2317101778	重度訪問介護	訪問介護ひだまり	名古屋市千種区末盛通1丁目26番地の1パラシオン覚王山704	052-977-7108	合同会社アーク	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2317101778	同行援護	訪問介護ひだまり	名古屋市千種区末盛通1丁目26番地の1パラシオン覚王山704	052-977-7108	合同会社アーク	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2317101778	行動援護	訪問介護ひだまり	名古屋市千種区末盛通1丁目26番地の1パラシオン覚王山704	052-977-7108	合同会社アーク	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316402292	居宅介護	訪問介護ステーション アド・バンス	名古屋市天白区鴻の巣二丁目1714番地	052-918-2828	株式会社アド・バンス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316402292	重度訪問介護	訪問介護ステーション アド・バンス	名古屋市天白区鴻の巣二丁目1714番地	052-918-2828	株式会社アド・バンス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316402292	同行援護	訪問介護ステーション アド・バンス	名古屋市天白区鴻の巣二丁目1714番地	052-918-2828	株式会社アド・バンス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316402292	行動援護	訪問介護ステーション アド・バンス	名古屋市天白区鴻の巣二丁目1714番地	052-918-2828	株式会社アド・バンス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2318502313	居宅介護	訪問介護ステーションゆめあかり	名古屋市緑区篭山三丁目119番地テラスレジデンス鳴海A41号室	080-4549-9184	合同会社リノア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2318502313	重度訪問介護	訪問介護ステーションゆめあかり	名古屋市緑区篭山三丁目119番地テラスレジデンス鳴海A41号室	080-4549-9184	合同会社リノア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2318502313	行動援護	訪問介護ステーションゆめあかり	名古屋市緑区篭山三丁目119番地テラスレジデンス鳴海A41号室	080-4549-9184	合同会社リノア	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2318502305	短期入所	スマイルホーム名古屋徳重(短期入所)	名古屋市緑区徳重二丁目1805番地	0562-45-2927	RJソーシャルケア名古屋株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316201280	就労選択支援	就労選択支援こねっこ	名古屋市昭和区山手通5丁目21番地の1	052-842-9137	一般社団法人あいち発達障害サポートネットワーク	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2310102443	就労移行支援	就労移行支援事業所Kaien名古屋	名古屋市中村区太閤四丁目9番11号中駒名駅西マンションⅡ 1階	050-2018-0727	株式会社Kaien	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316402276	就労移行支援	はたらくの窓口 野並校	名古屋市天白区古川町86番地NONAMIハウス 1A	0565-42-6370	株式会社KyoMi	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2311302869	就労継続支援A型	紡ぐ扉	名古屋市中川区山王三丁目16番6号	052-880-9730	株式会社友照	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2317101760	就労継続支援B型	就労継続支援B型事業所 ワンダーワークIT池下	名古屋市千種区池下一丁目4番19号安藤ビル1階	052-659-6018	ノゾミ株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316102249	就労継続支援B型	リバイブ名古屋丸の内	名古屋市中区丸の内一丁目1番13号ハートヒルズ丸の内 2F	03-5348-0085	株式会社フォーユー	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2317602700	就労継続支援B型	ライズワーク	名古屋市守山区小幡常燈19番5号CASA小幡1F	052-769-1525	株式会社ライズワーク	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2311302851	就労継続支援B型	ソレイユ中川アクア	名古屋市中川区小本二丁目1番10号	052-419-0660	特定非営利活動法人みまもりネット	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2310202318	就労継続支援B型	就労継続支援B型事業所ORIN	名古屋市西区又穂町1丁目27番地名城ビル2階	080-4865-2553	株式会社PUN	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316402268	就労継続支援B型	ワークサポート野並	名古屋市天白区野並一丁目1番地コーポ華102号室	052-836-0112	株式会社神宮	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2310202326	就労継続支援B型	ReRe・port	名古屋市西区栄生二丁目3番11号UNCビル2階	052-990-4755	ReRe合同会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316402284	就労継続支援B型	C.P.エジュ翼	名古屋市天白区中坪町277番地	052-433-0558	和田フードテック株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2317200729	就労定着支援	ディーキャリア千種オフィス	名古屋市東区葵三丁目12番6号	052-937-1555	株式会社ミレーヌ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2328500356	共同生活援助	日中サービス支援型障がい者グループホーム スマイルホーム名古屋徳重	名古屋市緑区徳重二丁目1805番地	0562-45-2927	RJソーシャルケア名古屋株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316102256	就労移行支援	多機能事業所Formosa	名古屋市中区丸の内一丁目9番21号丸の内IHビル1階	052-211-9866	株式会社Formosa	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2316102256	就労継続支援A型	多機能事業所Formosa	名古屋市中区丸の内一丁目9番21号丸の内IHビル1階	052-211-9866	株式会社Formosa	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2338100239	特定相談支援	支援センターぬくもり	名古屋市南区呼続一丁目2番28号GQBASE2F	052-755-6700	株式会社グリップ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2311201665	生活介護	ひだまリハ	名古屋市港区宝神二丁目2308番地	052-720-5677	株式会社シルバーライフ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2360181727	移動支援	ケアステーション音色	春日井市神屋町2298番地431	0568-40-7531	有限会社UEDA SYSTEM WORKS	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2367630940	移動支援	ヘルパーステーションさんご	名古屋市守山区桔梗平二丁目1201番地スカイパーク201号室	052-778-7058	株式会社RELIFE	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2367330954	移動支援	訪問介護リノア	名古屋市北区萩野通1丁目28番地の5サンホワイト萩野通303号室	052-903-9811	株式会社あうん	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-06-01	2366430979	移動支援	訪問介護ステーション アド・バンス	名古屋市天白区鴻の巣二丁目1714番地	052-918-2828	株式会社アド・バンス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026052900011/file_contents/20260601ichiran.pdf
+s	2026-05-01	2311301150	行動援護	訪問介護オフコース	名古屋市中川区万場五丁目2413番地ハイツM105号室	052-446-6290	合同会社青嵐	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318101520	居宅介護	ヘルパーステーションぬくもり	名古屋市南区大磯通6丁目7番地日置ビル2B	052-691-3400	合同会社芽生	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2317602676	重度訪問介護	ヘルパーステーション&~	名古屋市守山区村前町160番地長谷川ビル守山2A	080-4302-2472	合同会社SA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318502271	居宅介護	ほっぺ	名古屋市緑区尾崎山一丁目328番地	052-625-1114	有限会社ナゴヤ・ベビーシッター・サービス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311201640	居宅介護	ホワイトケアスマイルヘルパーステーション	名古屋市港区秋葉二丁目115番地	052-355-9990	株式会社タナテックス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311201640	重度訪問介護	ホワイトケアスマイルヘルパーステーション	名古屋市港区秋葉二丁目115番地	052-355-9990	株式会社タナテックス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316402227	居宅介護	ふとしヘルパーステーション	名古屋市天白区保呂町2305番地ラフィーネ保呂町201号室	052-893-6197	合同会社ほがら	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311401158	居宅介護	トモダチ訪問介護瑞穂店	名古屋市瑞穂区彌富町字月見ヶ岡3番地の2八勝ビル205号室	080-348-6390	株式会社サバイバルライフ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311401158	重度訪問介護	トモダチ訪問介護瑞穂店	名古屋市瑞穂区彌富町字月見ヶ岡3番地の2八勝ビル205号室	080-348-6390	株式会社サバイバルライフ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2310202292	居宅介護	ヘルパーステーションちゅろす	名古屋市西区栄生二丁目2番9号Lives Residence Sako601号室	052-627-1280	ICC・I株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2310202292	重度訪問介護	ヘルパーステーションちゅろす	名古屋市西区栄生二丁目2番9号Lives Residence Sako601号室	052-627-1280	ICC・I株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2310102435	居宅介護	ハーツ訪問介護	名古屋市中村区千原町2番43号メタモルフゥオー千原9B	080-8165-7083	株式会社サンハーツ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2310102435	重度訪問介護	ハーツ訪問介護	名古屋市中村区千原町2番43号メタモルフゥオー千原9B	080-8165-7083	株式会社サンハーツ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316402243	居宅介護	ヘルパーステーション和楽縁高坂	名古屋市天白区高坂町75番地の1ナーシング和楽縁高坂1F	052-253-7583	ガゼル株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316402243	重度訪問介護	ヘルパーステーション和楽縁高坂	名古屋市天白区高坂町75番地の1ナーシング和楽縁高坂1F	052-253-7583	ガゼル株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2310202300	居宅介護	ピース・ホームケア	名古屋市西区新道一丁目13番29号サンモール浅間201号室	090-6894-8885	株式会社Peace of Mind	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2310202300	重度訪問介護	ピース・ホームケア	名古屋市西区新道一丁目13番29号サンモール浅間201号室	090-6894-8885	株式会社Peace of Mind	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2310202300	行動援護	ピース・ホームケア	名古屋市西区新道一丁目13番29号サンモール浅間201号室	090-6894-8885	株式会社Peace of Mind	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311100990	居宅介護	ホワイトケアスマイル神宮ヘルパーステーション	名古屋市熱田区森後町10番1号パール熱田103号室	052-355-9990	株式会社タナテックス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311100990	重度訪問介護	ホワイトケアスマイル神宮ヘルパーステーション	名古屋市熱田区森後町10番1号パール熱田103号室	052-355-9990	株式会社タナテックス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316102199	居宅介護	ミレニアリズム	名古屋市中区富士見町13番19号富士見町八木ビル406	052-211-8916	株式会社ミレニアlism	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316102199	重度訪問介護	ミレニアリズム	名古屋市中区富士見町13番19号富士見町八木ビル406	052-211-8916	株式会社ミレニアlism	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316402250	居宅介護	訪問介護日常	名古屋市天白区島田五丁目709番地アルファ島田201	052-726-5841	株式会社RISE	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316402250	重度訪問介護	訪問介護日常	名古屋市天白区島田五丁目709番地アルファ島田201	052-726-5841	株式会社RISE	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318001803	居宅介護	マエホ介護サービス	名古屋市名東区望が丘308番地コーポおくほ1階	070-5251-0658	有限会社マエホ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318001803	重度訪問介護	マエホ介護サービス	名古屋市名東区望が丘308番地コーポおくほ1階	070-5251-0658	有限会社マエホ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318002256	居宅介護	ヘルパーファクトリーリアン	名古屋市名東区極楽二丁目136番地	052-702-9963	株式会社心	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318002256	重度訪問介護	ヘルパーファクトリーリアン	名古屋市名東区極楽二丁目136番地	052-702-9963	株式会社心	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318002264	居宅介護	BEST AID訪問介護ステーション	名古屋市名東区平和が丘四丁目275番地藤和マンション201号室	052-717-4816	BEST AID株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318002264	重度訪問介護	BEST AID訪問介護ステーション	名古屋市名東区平和が丘四丁目275番地藤和マンション201号室	052-717-4816	BEST AID株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318002264	同行援護	BEST AID訪問介護ステーション	名古屋市名東区平和が丘四丁目275番地藤和マンション201号室	052-717-4816	BEST AID株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2317602684	居宅介護	メディカルケア千代田橋訪問介護事業所	名古屋市守山区小幡千代田5番7号	052-775-3300	株式会社浚洗工業	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2317602684	重度訪問介護	メディカルケア千代田橋訪問介護事業所	名古屋市守山区小幡千代田5番7号	052-775-3300	株式会社浚洗工業	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2317602692	居宅介護	訪問介護ステーション からふるサポート 守山	名古屋市守山区瀬古東一丁目1610番地	052-462-1210	日本ライフケアソリューションズ株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2317602692	重度訪問介護	訪問介護ステーション からふるサポート 守山	名古屋市守山区瀬古東一丁目1610番地	052-462-1210	日本ライフケアソリューションズ株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311401166	居宅介護	ケアサポートみかんやま	名古屋市瑞穂区密柑山町2丁目47番地第3福貴荘302	052-893-6647	合同会社大丈夫	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311401166	重度訪問介護	ケアサポートみかんやま	名古屋市瑞穂区密柑山町2丁目47番地第3福貴荘302	052-893-6647	合同会社大丈夫	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311401166	行動援護	ケアサポートみかんやま	名古屋市瑞穂区密柑山町2丁目47番地第3福貴荘302	052-893-6647	合同会社大丈夫	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311401166	同行援護	ケアサポートみかんやま	名古屋市瑞穂区密柑山町2丁目47番地第3福貴荘302	052-893-6647	合同会社大丈夫	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311302828	居宅介護	訪問介護事業所 ビギン	名古屋市中川区西中島二丁目606番地OS・SKYマンション西中島Ⅱ 102号室	052-364-7550	株式会社コンプリート	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311302828	重度訪問介護	訪問介護事業所 ビギン	名古屋市中川区西中島二丁目606番地OS・SKYマンション西中島Ⅱ 102号室	052-364-7550	株式会社コンプリート	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2317101745	生活介護	生活介護 ESPOIR	名古屋市千種区今池二丁目2番9号-1	052-846-4176	株式会社ZERO IMPRESSION	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311302836	短期入所	学び宿いやし	名古屋市中川区助光二丁目2101番地	052-363-1555	株式会社エスサポート	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311201418	短期入所	ヘルパーステーション和が家	名古屋市港区錦町5番1号	052-755-5947	株式会社鵬信商事	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318502289	短期入所	ゆたか生活支援事業所みどり	名古屋市緑区平手北二丁目1104番地	052-698-7356	社会福祉法人ゆたか福祉会	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316102231	自立訓練(生活訓練)	自立訓練ITリワーク 名古屋丸の内	名古屋市中区丸の内二丁目16番23号CHIYODA丸の内ビル8階	090-9220-7709	株式会社HYUGA	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316201272	就労継続支援B型	リバイブ名古屋桜山	名古屋市昭和区桜山町5丁目95番地の1レナジア桜山 1F	052-875-5655	株式会社フォーユー	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316102207	就労継続支援B型	就労継続支援B型コレッド大須	名古屋市中区大須1丁目7番14号パークIM5階	052-684-4107	ウィルク株式会社	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316102215	就労継続支援B型	ティアラボ	名古屋市中区錦二丁目5番33号錦21号館1F	052-220-6606	株式会社リミックスプロダクツ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2317101752	就労継続支援B型	TECH-tech PCカレッジ 東山公園駅前	名古屋市千種区東山通5丁目34番地の1NLRA Higashiyama 3F	052-459-0515	株式会社日本教育総合学校	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318502297	就労継続支援B型	ナーシングネクスト左京山	名古屋市緑区曽根二丁目270番地	052-990-2758	株式会社ナーシング	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2318002272	就労継続支援B型	B-FLAT	名古屋市名東区西山本通2丁目12番地エミナンス松岡202・203号室	090-6080-7358	株式会社B-FLAT	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311201657	就労継続支援B型	コスモスみなと	名古屋市港区木場町8番地の67	052-228-9850	株式会社コスモス	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2316102223	就労継続支援B型	ラシクラボ名古屋伏見	名古屋市中区栄一丁目10番29号伏見FGビルディング 2F	050-3529-6396	株式会社ULT	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2311302844	就労継続支援B型	就労継続支援B型ぼちぼち	名古屋市中川区前並町28番地カナダビル3F	058-722-6489	特定非営利活動法人MAAM	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2320100452	共同生活援助	くりいろ	名古屋市中村区横井一丁目27番地	052-589-4691	NPO法人メイクライフ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2321200343	共同生活援助	グループホーム和が家	名古屋市港区錦町5番1号	052-755-5947	株式会社鵬信商事	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2326400443	共同生活援助	共同生活援助くるみHARA	名古屋市天白区原一丁目1712番地しあわせSO	090-2680-8987	株式会社ウェルゲイン	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2321300630	共同生活援助	グループホームけや木	名古屋市中川区戸田ゆたか二丁目1403番地	052-303-0378	合同会社ひなたの森	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2320200310	共同生活援助	グループホーム イーフォレスト名塚	名古屋市西区名塚町5丁目12番地	052-982-6172	一般社団法人イーフォレスト	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2330200383	特定相談支援	相談支援事業所ライフサポート	名古屋市西区上小田井二丁目173番地コーポハンター401	080-4920-6357	一般社団法人ライフサポート	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2370200376	障害児相談支援	相談支援事業所ライフサポート	名古屋市西区上小田井二丁目173番地コーポハンター401	080-4920-6357	一般社団法人ライフサポート	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2331300331	特定相談支援	相談支援わなっぷ	名古屋市中川区露橋一丁目7番2号	080-6954-7721	合同会社じゃんぽっぷ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2371300316	障害児相談支援	相談支援わなっぷ	名古屋市中川区露橋一丁目7番2号	080-6954-7721	合同会社じゃんぽっぷ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2377600461	障害児相談支援	相談支援事業所アンブレラ	名古屋市守山区四軒家一丁目1558番地の2	0561-78-3625	特定非営利活動法人アップル・シード	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2361430933	移動支援	トモダチ訪問介護瑞穂店	名古屋市瑞穂区彌富町字月見ヶ岡3番地の2八勝ビル205号室	080-3488-6390	株式会社サバイバルライフ	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+s	2026-05-01	2360181719	移動支援	訪問介護結羽ケア	春日井市出川町四丁目8-1ブランシェアウトリバー2号室	0568-58-5898	株式会社山桜	https://www.kaigo-wel.city.nagoya.jp/view/wel/docs/2026042800086/file_contents/20260501ichiran.pdf
+h	2025-12-01	2327300238	共同生活援助	BLUE SKY				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-15	2316100763	同行援護	アースライフケア				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2310101882	居宅介護	介護事業所みっれ名古屋				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2310101882	重度訪問介護	介護事業所みっれ名古屋				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2310201807	就労継続支援B型	プラスアルファ				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2311200873	居宅介護	ヘルパーステーション こころの郷				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2311200873	重度訪問介護	ヘルパーステーション こころの郷				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2311200873	同行援護	ヘルパーステーション こころの郷				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2311200873	行動援護	ヘルパーステーション こころの郷				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2316401161	生活介護	チャイルドケアHEARTHアカデミー				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2316401161	自立訓練(生活訓練)	チャイルドケアHEARTHアカデミー				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2316401161	自立訓練(機能訓練)	チャイルドケアHEARTHアカデミー				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2317101497	就労継続支援B型	PUANA				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2318501646	居宅介護	エム訪問介護ステーション				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2318501646	重度訪問介護	エム訪問介護ステーション				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2318501810	居宅介護	ヘルパーステーションなつめ				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2318501810	重度訪問介護	ヘルパーステーションなつめ				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2318501810	行動援護	ヘルパーステーションなつめ				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2327600520	共同生活援助	KANAKA・ひょうたんやま				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002341_1.pdf
+h	2025-12-31	2331300257	特定相談支援	Onenessサポート				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/363/2002342_1.pdf
+h	2026-04-30	2351100298	児童発達支援	Amis etAmiesあつた				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-04-30	2351100298	放課後等デイサービス	Amis etAmiesあつた				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-04-30	2357100482	児童発達支援	activeRise				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-04-30	2357100482	放課後等デイサービス	activeRise				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-04-30	2358000269	児童発達支援	Rise				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-04-30	2358000269	放課後等デイサービス	Rise				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-04-30	2358000608	児童発達支援	SunRise				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-04-30	2358000608	放課後等デイサービス	SunRise				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-04-30	2358500524	児童発達支援	シリウスA				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-04-30	2358500524	放課後等デイサービス	シリウスA				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-05-31	2356100129	放課後等デイサービス	LITALICOジュニア名古屋伏見教室				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-05-31	2358000582	放課後等デイサービス	放課後等デイサービスFit’s				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-06-30	2351100140	放課後等デイサービス	Passoくらぶ				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-06-30	2356200275	児童発達支援	キッズアカデミーころん昭和校				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-06-30	2356200275	放課後等デイサービス	キッズアカデミーころん昭和校				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-06-30	2357100169	児童発達支援	子どもの広場今池				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-06-30	2357100169	放課後等デイサービス	子どもの広場今池				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-06-30	2357100243	放課後等デイサービス	子どもの広場高畑				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-06-30	2358000210	放課後等デイサービス	ワンライフ牧の里スポーツパーク				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-06-30	2358000378	児童発達支援	スマイル				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-06-30	2358000378	放課後等デイサービス	スマイル				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-06-30	2358500557	児童発達支援	ナーシングステップ鳴海				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/696/2002661_1.pdf
+h	2026-08-31	2358500904	児童発達支援	くるみとあんこ				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/839/2002774_1.pdf
+h	2026-08-31	2358500904	放課後等デイサービス	くるみとあんこ				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/839/2002774_1.pdf
+h	2026-08-31	2358500904	保育所等訪問支援	くるみとあんこ				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/839/2002774_1.pdf
+h	2026-09-30	2351300609	児童発達支援	ここはれ				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/965/2002946_1.pdf
+h	2026-09-30	2351300609	放課後等デイサービス	ここはれ				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/965/2002946_1.pdf
+h	2026-09-30	2356100178	児童発達支援	Child Development Care Ceresyuru上前津				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/965/2002946_1.pdf
+h	2026-09-30	2356100178	放課後等デイサービス	Child Development Care Ceresyuru上前津				https://www.city.nagoya.jp/shikouhou/_res/projects/project_kouhou/_page_/002/002/965/2002946_1.pdf

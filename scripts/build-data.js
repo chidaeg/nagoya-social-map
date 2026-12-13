@@ -27,6 +27,7 @@ const fs = require("fs");
 const path = require("path");
 const https = require("https");
 const { execSync } = require("child_process");
+const { syncNagoyaEvents, loadNagoyaEvents } = require("./nagoya-sources");
 
 // 座標補完に使うWAM版（YYYYMM）。WAMは年2回（3月・9月）更新されるため、
 // 実行時に公開ページから最新版を自動検出する。検出できなければ下の既定値を使う。
@@ -419,6 +420,7 @@ function collectAdjacentFacilities(excludeBizNos) {
       const url = (r[cUrl] || "").trim() || (r[cCorpUrl] || "").trim();
       out.push({
         id,
+        no: /^\d{10}$/.test(bizNo) ? bizNo : "",
         name,
         category,
         ward: city.ward,
@@ -443,8 +445,9 @@ function collectAdjacentFacilities(excludeBizNos) {
 // 県サイトはスクリプトから取得できないため、TSV は人（Claude in Chrome）が月1回追記する。
 // 大府市・名古屋市・中核市は市が指定するため県の一覧には載らない。
 
-// 県のサービス名（全角・半角混在、「(一般型)」「(共生型)」等の付記あり）→ 表示カテゴリ
-const CATEGORY_SET = new Set(Object.values(WAM_SVC_CATEGORY));
+// 県・市の公表でのサービス名（全角・半角混在、「(一般型)」「(共生型)」等の付記あり）→ 表示カテゴリ
+const CATEGORY_SET = new Set([...Object.values(WAM_SVC_CATEGORY), ...Object.values(KIND_CATEGORY)]);
+const CATEGORY_ALIAS = { "特定相談支援": "計画相談支援", "地域活動支援センター": "地域活動支援" };
 function prefCategory(svc) {
   let s = (svc || "")
     .replace(/[\uFF01-\uFF5E]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
@@ -452,6 +455,7 @@ function prefCategory(svc) {
   s = s.replace(/\((共生型|基準該当|一般型|資格取得型|介護サービス包括型|外部サービス利用型|日中サービス支援型)\)/g, "");
   s = s.replace(/\(([AB])型\)/, "$1型");
   if (s === "共同生活援助") return "共同生活援助（グループホーム）";
+  if (CATEGORY_ALIAS[s]) return CATEGORY_ALIAS[s];
   s = s.replace(/\(/g, "（").replace(/\)/g, "）");
   return CATEGORY_SET.has(s) ? s : null;
 }
@@ -470,7 +474,7 @@ function loadAichiEvents() {
 }
 
 // 隣接市町の配列に県の指定・廃止を反映する。事業所番号×カテゴリごとに最新の出来事で判断。
-// 戻り値: 県の廃止届で除いた事業所の id → 廃止日（changes.json の理由表示用）
+// 戻り値: 県の廃止届で除いた事業所の id → 理由（changes.json の理由表示用）
 async function applyAichiEvents(adjacent, nagoyaBizNos) {
   const latest = new Map();
   for (const e of loadAichiEvents()) {
@@ -485,7 +489,7 @@ async function applyAichiEvents(adjacent, nagoyaBizNos) {
     const idx = adjacent.findIndex((x) => x.id === id);
     if (e.kind === "h") {
       if (idx >= 0) { adjacent.splice(idx, 1); removed++; }
-      closedIds.set(id, e.date);
+      closedIds.set(id, `愛知県に廃止の届出（${e.date}）`);
       continue;
     }
     if (idx >= 0 || nagoyaBizNos.has(e.no)) continue; // WAM に既にある
@@ -496,6 +500,7 @@ async function applyAichiEvents(adjacent, nagoyaBizNos) {
     if (!g) { failed++; console.log(`   WARN 県の新規指定の座標が取れず: ${e.name} ${e.address}`); continue; }
     adjacent.push({
       id,
+      no: e.no,
       name: e.name,
       category: e.category,
       ward: city.ward,
@@ -517,37 +522,137 @@ async function applyAichiEvents(adjacent, nagoyaBizNos) {
   return closedIds;
 }
 
+// ---------- 名古屋市の新規指定・廃止（ウェルネットの新規指定PDF・市公報の廃止告示） ----------
+// data/nagoya-events.tsv は scripts/nagoya-sources.js が毎回自動で追記する。
+const NEW_DESIGNATION_DAYS = 180; // 新規指定PDFから補うのは指定日から半年以内（それ以上一覧CSVに出ないものは追わない）
+
+function withCategory(events) {
+  const out = [];
+  for (const e of events) {
+    const category = prefCategory(e.svc);
+    if (category) out.push({ ...e, category });
+  }
+  return out;
+}
+
+// out: 名古屋市分を含む一覧（破壊的に変更）。welSince: id → 一覧CSVの指定年月日（YYYY-MM-DD）
+async function applyNagoyaEvents(out, nagoyaBizNos, welSince) {
+  const latest = new Map();
+  for (const e of withCategory(loadNagoyaEvents())) {
+    const k = e.no + "_" + e.category;
+    const cur = latest.get(k);
+    if (!cur || e.date >= cur.date) latest.set(k, e);
+  }
+  const closedIds = new Map();
+  const cutoff = new Date(Date.now() - NEW_DESIGNATION_DAYS * 864e5).toISOString().slice(0, 10);
+  let removed = 0, added = 0, failed = 0;
+  for (const e of latest.values()) {
+    const same = (x) => WARD_SET.has(x.ward) && x.no === e.no && x.category === e.category;
+    if (e.kind === "h") {
+      // 一覧CSVにまだ残っていて、指定年月日が廃止日より前なら外す（廃止後に同じ番号で再指定された事業所は残す）
+      for (let i = out.length - 1; i >= 0; i--) {
+        if (!same(out[i])) continue;
+        const since = welSince.get(out[i].id);
+        if (since && since >= e.date) continue;
+        closedIds.set(out[i].id, `名古屋市に廃止の届出（${e.date}）`);
+        out.splice(i, 1);
+        removed++;
+      }
+      continue;
+    }
+    if (e.date < cutoff || out.some(same)) continue;
+    const ward = extractWard("名古屋市" + e.address.replace(/^名古屋市/, ""));
+    if (!ward) continue;
+    const head = e.address.split(/[\s　]/)[0];
+    const g = await geocode("愛知県" + head);
+    if (!g) { failed++; console.log(`   WARN 名古屋市の新規指定の座標が取れず: ${e.name} ${e.address}`); continue; }
+    out.push({
+      id: `${e.no}_new_${e.category}`,
+      no: e.no,
+      name: e.name,
+      category: e.category,
+      ward,
+      address: e.address,
+      corp: e.corp || "",
+      lat: Math.round(g.lat * 1e6) / 1e6,
+      lng: Math.round(g.lng * 1e6) / 1e6,
+      approx: !g.precise,
+      tel: e.tel || "",
+      url: "",
+      target: [],
+      features: [],
+      note: `名古屋市 ${e.date} 新規指定（事業所検索への反映待ち）`,
+    });
+    nagoyaBizNos.add(e.no);
+    added++;
+  }
+  console.log(`   名古屋市の新規指定・廃止を反映: 廃止で除外 ${removed} / 新規指定を追加 ${added}` +
+    (failed ? ` / 座標取得失敗 ${failed}` : ""));
+  return closedIds;
+}
+
+// 事業所番号_カテゴリ → 公式の廃止理由（愛知県・名古屋市の公表）。changes.json の理由をあとから補うのに使う
+function closureReasons() {
+  const map = new Map();
+  for (const e of loadAichiEvents()) {
+    if (e.kind === "h") map.set(e.no + "_" + e.category, `愛知県に廃止の届出（${e.date}）`);
+  }
+  for (const e of withCategory(loadNagoyaEvents())) {
+    if (e.kind === "h") map.set(e.no + "_" + e.category, `名古屋市に廃止の届出（${e.date}）`);
+  }
+  return map;
+}
+
 // ---------- 変更履歴（消えた・増えた事業所） ----------
 function todayJST() {
   return new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 }
+const GENERIC_REASON = "元データから消えた（廃止・休止・番号変更などの可能性）";
+// 事業所番号。no が無い古いデータは id（"2310100124_58" / "wam_2310100124_居宅介護"）から取る
+const numOf = (x) => x.no || (String(x.id).match(/^(?:wam_)?(\d{10})_/) || [])[1] || null;
+// 同じ事業所・サービスでも出どころ（一覧CSV / 新規指定PDF / WAM）で id が変わるため、
+// id も「事業所番号＋カテゴリ」も一致しないものだけを消えた・増えたとみなす。
+const numKey = (x) => (numOf(x) ? numOf(x) + "_" + x.category : x.id);
 function recordChanges(prev, next, closedIds) {
   const brief = (x) => ({
     id: x.id,
-    wam: (String(x.id).match(/\d{10}/) || [null])[0],
+    wam: numOf(x),
     name: x.name,
     category: x.category,
     ward: x.ward,
     address: x.address,
   });
-  const prevById = new Map(prev.map((x) => [x.id, x]));
-  const nextIds = new Set(next.map((x) => x.id));
-  const removed = prev.filter((x) => !nextIds.has(x.id)).map((x) => ({
+  const prevIds = new Set(prev.map((x) => x.id)), nextIds = new Set(next.map((x) => x.id));
+  const prevKeys = new Set(prev.map(numKey)), nextKeys = new Set(next.map(numKey));
+  const removed = prev.filter((x) => !nextIds.has(x.id) && !nextKeys.has(numKey(x))).map((x) => ({
     ...brief(x),
-    reason: closedIds.has(x.id) ? `愛知県に廃止の届出（${closedIds.get(x.id)}）` : "元データから消えた（廃止・休止・番号変更などの可能性）",
+    reason: closedIds.get(x.id) || GENERIC_REASON,
   }));
-  const added = next.filter((x) => !prevById.has(x.id)).map(brief);
+  const added = next.filter((x) => !prevIds.has(x.id) && !prevKeys.has(numKey(x))).map(brief);
   if (removed.length > MAX_REMOVED && process.env.ALLOW_MASS_REMOVAL !== "1") {
     throw new Error(
       `前回から ${removed.length} 件が消えています（上限 ${MAX_REMOVED}）。取得失敗の可能性があるため書き出しを中止しました。` +
       `意図した変更なら ALLOW_MASS_REMOVAL=1 で再実行してください。`
     );
   }
-  if (!removed.length && !added.length) return { removed: 0, added: 0 };
   const log = fs.existsSync(CHANGES) ? JSON.parse(fs.readFileSync(CHANGES, "utf8")) : [];
-  log.unshift({ date: todayJST(), wamVersion: WAM_VERSION, removed, added });
-  fs.writeFileSync(CHANGES, JSON.stringify(log.slice(0, CHANGES_KEEP), null, 1) + "\n");
-  return { removed: removed.length, added: added.length };
+  if (removed.length || added.length) {
+    log.unshift({ date: todayJST(), wamVersion: WAM_VERSION, removed, added });
+  }
+  // 公式の廃止告示は消えてから数か月後に出るので、過去の「元データから消えた」にも理由を補う
+  const reasons = closureReasons();
+  let annotated = 0;
+  for (const entry of log) {
+    for (const r of entry.removed || []) {
+      if (r.reason !== GENERIC_REASON) continue;
+      const why = r.wam && reasons.get(r.wam + "_" + r.category);
+      if (why) { r.reason = why; annotated++; }
+    }
+  }
+  if (removed.length || added.length || annotated) {
+    fs.writeFileSync(CHANGES, JSON.stringify(log.slice(0, CHANGES_KEEP), null, 1) + "\n");
+  }
+  return { removed: removed.length, added: added.length, annotated };
 }
 
 // ---------- ウェルネット: 種別ごとにCSV取得 ----------
@@ -682,8 +787,12 @@ async function main() {
   const { byNo: wamByNo, byAddr: wamByAddr, urlByNo: wamUrlByNo } = await buildWamCoordMap();
   console.log(`   WAM座標: 事業所番号 ${wamByNo.size} / 住所 ${wamByAddr.size} / URL ${wamUrlByNo.size}`);
 
+  console.log("①-2 名古屋市の新規指定・廃止の公表を確認中...");
+  await syncNagoyaEvents();
+
   console.log("② ウェルネットの一覧を取得中（種別ごと）...");
   const out = [];
+  const welSince = new Map(); // id → 指定年月日（廃止告示との前後判定用）
   const seen = new Set();
   const nagoyaBizNos = new Set(); // 隣接市町取り込み時の重複除外用
   const stats = {};
@@ -704,6 +813,8 @@ async function main() {
     const cAddr = c("所在地");
     const cTel = c("電話番号");
     const cId = c("ID");
+    const cSince = c("指定年月日");
+    const cAlt = c("移動・地域活動支援事業所番号"); // 移動支援・地域活動支援は事業所番号がこちらにだけ入る
     const targetCols = ["身体", "知的", "精神", "難病", "障害児"].map((t) => [t, c(t)]);
     const featCols = ["給食", "入浴", "送迎"].map((t) => [t, c(t)]);
 
@@ -716,7 +827,8 @@ async function main() {
       if (!ward) continue; // 名古屋市16区以外（市外データ等）は除外
 
       const bizNo = (r[cNo] || "").replace(/"/g, "").trim();
-      const id = (bizNo || `wel${r[cId]}`) + "_" + kind;
+      const altNo = (r[cAlt] || "").replace(/"/g, "").trim();
+      const id = (bizNo || `wel${r[cId]}`) + "_" + kind; // id は既存のリンク互換のため変えない（番号は no に持つ）
       if (seen.has(id)) continue;
       seen.add(id);
 
@@ -746,6 +858,7 @@ async function main() {
 
       out.push({
         id,
+        no: /^\d{10}$/.test(bizNo) ? bizNo : /^\d{10}$/.test(altNo) ? altNo : "",
         name,
         category,
         ward,
@@ -762,13 +875,17 @@ async function main() {
       });
       stats[category] = (stats[category] || 0) + 1;
       if (bizNo) nagoyaBizNos.add(bizNo);
+      if (altNo) nagoyaBizNos.add(altNo);
+      const sm = (r[cSince] || "").match(/(\d{4})\/(\d{1,2})\/(\d{1,2})/);
+      if (sm) welSince.set(id, `${sm[1]}-${sm[2].padStart(2, "0")}-${sm[3].padStart(2, "0")}`);
     }
   }
   saveGeocodeCache();
 
   console.log("③ 隣接市町の事業所をWAMから取り込み中...");
+  const nagoyaClosed = await applyNagoyaEvents(out, nagoyaBizNos, welSince);
   const adjacent = collectAdjacentFacilities(nagoyaBizNos);
-  const closedIds = await applyAichiEvents(adjacent, nagoyaBizNos);
+  const closedIds = new Map([...nagoyaClosed, ...(await applyAichiEvents(adjacent, nagoyaBizNos))]);
   const adjStats = {};
   adjacent.forEach((x) => {
     out.push(x);
@@ -810,7 +927,8 @@ async function main() {
   const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : [];
   const ch = recordChanges(prev, out, closedIds); // 異常に多く消える場合はここで止まる
   fs.writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n");
-  console.log(`変更: 消えた ${ch.removed} 件 / 増えた ${ch.added} 件（data/changes.json に記録）`);
+  console.log(`変更: 消えた ${ch.removed} 件 / 増えた ${ch.added} 件（data/changes.json に記録）` +
+    (ch.annotated ? ` / 過去の「消えた」に公式の廃止理由を補記 ${ch.annotated} 件` : ""));
 
   console.log("\n=== カテゴリ別件数 ===");
   Object.entries(stats).sort().forEach(([k, v]) => console.log(`  ${k}: ${v}`));

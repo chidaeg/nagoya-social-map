@@ -718,8 +718,8 @@
   }
 
   // ?id= で指定された事業所へパン＆ズームして吹き出しを開く。
-  // ID完全一致を優先し、数字だけの指定は WAM事業所番号として "wam_番号_" の
-  // 前方一致で探す（同番号で複数カテゴリがある場合は先頭の事業所を開く。
+  // ID完全一致を優先し、数字だけの指定は事業所番号（facilities.json の no。古いデータは id の
+  // 先頭 "番号_" / "wam_番号_"）で探す（同番号で複数カテゴリがある場合は先頭の事業所を開く。
   // 同一地点なら吹き出しのページャー ◀ ▶ で他の事業所も見られる）。
   // 見つからない場合（データ更新で消えた等）は何もしない＝?q= 等の絞り込みだけが残る
   function openPendingFacility() {
@@ -729,7 +729,9 @@
     const f =
       state.facilities.find((x) => x.id === id) ||
       (/^\d+$/.test(id)
-        ? state.facilities.find((x) => x.id.startsWith("wam_" + id + "_"))
+        ? state.facilities.find(
+            (x) => x.no === id || x.id.startsWith(id + "_") || x.id.startsWith("wam_" + id + "_")
+          )
         : null);
     if (f) setActive(f.id, true);
   }
